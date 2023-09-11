@@ -140,4 +140,6 @@ Bronnen
 
 [2] https://www.techtarget.com/searchstorage/definition/cloud-testing
 
+[3] Van Vugt, Luc, Automated Testing in MIcrosoft Dynamics 365 Business Central, Packt, 10 December 2021
+
 [4] https://docs.docker.com/get-started/overview/
