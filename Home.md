@@ -1,0 +1,1 @@
+Op deze wiki staan alle pagina's die ik in github heb gemaakt. Als er documenten zijn die ik in word of in PDF format heb gemaakt, staan ze ergens anders. Een link die verwijst naar het document is te zien in de readme file. Overige documenten staan in diezelfde folders.
