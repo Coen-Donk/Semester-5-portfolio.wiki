@@ -100,7 +100,7 @@ Traag testproces:
 Het kan lang duren voordat tests zijn voltooid, wat de ontwikkeling en release van software vertraagt.
 
 Oplossing: 
-Automatiseer tests om de doorlooptijd te verkorten en gebruik parallelle testuitvoering om meerdere tests tegelijkertijd uit te voeren.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)<sup>3</sup>
+Automatiseer tests om de doorlooptijd te verkorten en gebruik parallelle testuitvoering om meerdere tests tegelijkertijd uit te voeren.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.) <sup>3</sup>
 
 
 Onvoldoende testdekking: 
