@@ -111,7 +111,7 @@ Handmatige testtaken:
 Handmatige taken in het testproces kunnen fouten en vertragingen veroorzaken.
 
 Oplossing: 
-Automatiseer repetitieve handmatige taken, zoals regressietests, om menselijke fouten te minimaliseren en tijd te besparen.
+Automatiseer repetitieve handmatige taken, zoals regressietests, om menselijke fouten te minimaliseren en tijd te besparen.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)
 
 
 Gebrek aan testomgevingen: 
