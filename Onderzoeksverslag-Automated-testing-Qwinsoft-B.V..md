@@ -48,23 +48,23 @@ Om deze vragen te beantwoorden maak ik gebruik van de DOT (Development Oriented 
 
 Vragen voor de interview
 
-1 Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
+1. Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
 
-2 Hebben jullie al ideeën waarom deze problemen zijn ontstaan?
+2. Hebben jullie al ideeën waarom deze problemen zijn ontstaan?
 
-3 Hebben jullie al stappen ondernomen om deze problemen aan te pakken? Zo ja, welke?
+3. Hebben jullie al stappen ondernomen om deze problemen aan te pakken? Zo ja, welke?
 
-4 Zijn er beperkingen in de huidige tools of systemen die jullie gebruiken voor testen?
+4. Zijn er beperkingen in de huidige tools of systemen die jullie gebruiken voor testen?
 
-5 Hoe communiceren jullie momenteel over testresultaten en problemen binnen de organisatie?
+5. Hoe communiceren jullie momenteel over testresultaten en problemen binnen de organisatie?
 
-6 Hoe hebben veranderingen in de manier waarop jullie software ontwikkelen invloed gehad op de manier waarop jullie testen en eventuele problemen die daaruit zijn voortgekomen?
+6. Hoe hebben veranderingen in de manier waarop jullie software ontwikkelen invloed gehad op de manier waarop jullie testen en eventuele problemen die daaruit zijn voortgekomen?
 
-7 Zijn er specifieke uitdagingen bij het testen van nieuwe functies in vergelijking met het testen van bestaande functionaliteit?
+7. Zijn er specifieke uitdagingen bij het testen van nieuwe functies in vergelijking met het testen van bestaande functionaliteit?
 
-8 Hoe zouden jullie idealiter willen dat de testomgeving eruitziet om efficiënter te zijn en softwareaanpassingen grondiger te testen?
+8. Hoe zouden jullie idealiter willen dat de testomgeving eruitziet om efficiënter te zijn en softwareaanpassingen grondiger te testen?
 
-9 Ervaart jullie team verschillende problemen bij verschillende versies van de software, met name bij de versies die nog worden onderhouden? 
+9. Ervaart jullie team verschillende problemen bij verschillende versies van de software, met name bij de versies die nog worden onderhouden? 
 
 
 Resultaten van de interviews
