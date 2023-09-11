@@ -59,15 +59,25 @@ Questions for the interview
 
 Resultaten van de interviews
 
-bevraagde
+bevraagde [Naam]
+
+Antwoorden:
 1
+
 2
+
 3
+
 4
+
 5
+
 6
+
 7
+
 8
+
 9
 
 ### Literatuur onderzoek
