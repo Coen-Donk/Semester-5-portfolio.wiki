@@ -10,15 +10,15 @@ neemt veel tijd in beslag en omdat het zo lang duurt is het niet mogelijk om al 
 draaien. 
 
 Het is mijn taak om deze problemen bij Qwinsoft op te lossen. Maar om dat te doen ben ik eerst van plan een onderzoek uit te voeren. De hoofdvraag van dit onderzoek is "Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
-gestelde standaarden en efficientie te verbeteren?". Ik verwacht op deze manier een duidelijker beeld te krijgen van wat er gedaan moet worden voordat ik begin aan het praktijk gedeelte. 
+gestelde standaarden en efficiëntie te verbeteren?". Ik verwacht op deze manier een duidelijker beeld te krijgen van wat er gedaan moet worden voordat ik begin aan het praktijk gedeelte. 
 ***
 
-# ONderzoeksvragen en onderzoeksmethode
+# Onderzoeksvragen en onderzoeksmethode
 
 ### Hoofdvraag:
 
 Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
-gestelde standaarden en efficientie te verbeteren?
+gestelde standaarden en efficiëntie te verbeteren?
 
 ### subvragen:
 
@@ -29,24 +29,24 @@ efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
 
 3. Welke strategieën en optimalisaties kunnen gebruikt worden binnen de testomgeving om het test proces te verbeteren?
 
-4. Hoe kan kan mock-data en/of kunstmatig gegenereeerde gegevens het best geintegreerd worden in de testomgeving 
+4. Hoe kan kan Mock-data en/of kunstmatig gegenereerde gegevens het best geïntegreerd worden in de testomgeving 
 zonder functionele data in gevaar te brengen?
 
 5. Hoe kan de effectiviteit en efficiëntie van unit tests gemeten worden en welke maatstaven kunnen gebruikt worden om de 
 impact van de verbeteringen van de testomgeving te beoordelen?
 
-6.  Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig 
+6.  Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van Mock-data en/of kunstmatig 
 gegenereerde gegevens?
 
 
 Om deze vragen te beantwoorden maak ik gebruik van de DOT (Development Oriented Triangulation) framework. De DOT framework bevat meerdere strategieën om een onderzoek uit te voeren, die weer methodes hebben om deze strategieën goed uit te voeren. Deze methodes, en strategieën kunnen gevonden worden bij de deelvragen zelf. 
 ***
 
-## 1. Wat zijn de huidige problemen en botttlenecks binnen de bestaande testomgeving die opgelost moeten worden om efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
+## 1. Wat zijn de huidige problemen en bottlenecks binnen de bestaande testomgeving die opgelost moeten worden om efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
 
-### Interivew
+### Interview
 
-Questions for the interview
+Vragen voor de interview
 
 1 Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
 
@@ -90,10 +90,12 @@ Antwoorden:
 8
 
 9
+### Samenvatting resultaten interviews
+
 
 ### Literatuur onderzoek
 
-Ik heb niet alleen interviews gehouden, maar ook online onderzoek gedaan om veelvoorkomende problemen en obstakels te vinden in bestaande testomgevingen, samen met mogelijke oplossingen. Mijn doel is om te onderzoeken of deze problemen vaker voorkomen en of deze oplossingen van nut kunnen zijn bij Qwinsoft. Hieronder zijn de resultaten te vinden van veel vorkomende problemen en mogelijke oplossingen daarvoor. 
+Ik heb niet alleen interviews gehouden, maar ook online onderzoek gedaan om veelvoorkomende problemen en obstakels te vinden in bestaande testomgevingen, samen met mogelijke oplossingen. Mijn doel is om te onderzoeken of deze problemen vaker voorkomen en of deze oplossingen van nut kunnen zijn bij Qwinsoft. Hieronder zijn de resultaten te vinden van veel voorkomende problemen en mogelijke oplossingen daarvoor. 
 
 
 Traag testproces: 
@@ -142,13 +144,19 @@ Klantinteracties simuleren in een testomgeving kan complex en tijdrovend zijn, m
 
 Oplossing:
 Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, waardoor een geïsoleerde en reproduceerbare omgeving wordt gecreëerd voor het simuleren van klantinteracties. Dit verbetert de betrouwbaarheid en consistentie van tests en maakt het gemakkelijker om verschillende scenario's te testen. [<sup>4</sup>](https://docs.docker.com/get-started/overview/)
+
+### Samenvatting interview + literatuur onderzoek.
+
+
 ***
+
+
 
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, Geraadpleegt op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
 
-[2] https://www.techtarget.com/searchstorage/definition/cloud-testing
+[2] Wesley Chai, Februari 2021, Cloud Testing, Geraadpleegt op 11/09/2023 van https://www.techtarget.com/searchstorage/definition/cloud-testing
 
 [3] Van Vugt, Luc, Automated Testing in MIcrosoft Dynamics 365 Business Central, Packt, 10 December 2021
 
