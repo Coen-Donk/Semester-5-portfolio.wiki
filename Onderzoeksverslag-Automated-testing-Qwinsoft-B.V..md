@@ -146,7 +146,7 @@ Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, 
 
 Bronnen 
 
-[1] https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
+[1] 7 Augustus, 2023, Parallel Testing, Geraadpleegt op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
 
 [2] https://www.techtarget.com/searchstorage/definition/cloud-testing
 
