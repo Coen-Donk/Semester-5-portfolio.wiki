@@ -25,20 +25,15 @@ gestelde standaarden en efficientie te verbeteren?
 1. Wat zijn de huidige problemen en bottlenecks binnen de bestaande testomgeving die opgelost moeten worden om 
 efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
 
-
 2. Wat zijn de beste strategieën en technieken voor het ontwerpen en implementeren van unit tests?
 
-
 3. Welke strategieën en optimalisaties kunnen gebruikt worden binnen de testomgeving om het test proces te verbeteren?
-
 
 4. Hoe kan kan mock-data en/of kunstmatig gegenereeerde gegevens het best geintegreerd worden in de testomgeving 
 zonder functionele data in gevaar te brengen?
 
-
 5. Hoe kan de effectiviteit en efficiëntie van unit tests gemeten worden en welke maatstaven kunnen gebruikt worden om de 
 impact van de verbeteringen van de testomgeving te beoordelen?
-
 
 6.  Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig 
 gegenereerde gegevens?
@@ -54,14 +49,23 @@ Om deze vragen te beantwoorden maak ik gebruik van de DOT (Development Oriented 
 Questions for the interview
 
 1 Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
+
 2 Hebben jullie al ideeën waarom deze problemen zijn ontstaan?
+
 3 Hebben jullie al stappen ondernomen om deze problemen aan te pakken? Zo ja, welke?
+
 4 Zijn er beperkingen in de huidige tools of systemen die jullie gebruiken voor testen?
+
 5 Hoe communiceren jullie momenteel over testresultaten en problemen binnen de organisatie?
+
 6 Hoe hebben veranderingen in de manier waarop jullie software ontwikkelen invloed gehad op de manier waarop jullie testen en eventuele problemen die daaruit zijn voortgekomen?
+
 7 Zijn er specifieke uitdagingen bij het testen van nieuwe functies in vergelijking met het testen van bestaande functionaliteit?
+
 8 Hoe zouden jullie idealiter willen dat de testomgeving eruitziet om efficiënter te zijn en softwareaanpassingen grondiger te testen?
+
 9 Ervaart jullie team verschillende problemen bij verschillende versies van de software, met name bij de versies die nog worden onderhouden? 
+
 
 Resultaten van de interviews
 
@@ -96,7 +100,7 @@ Traag testproces:
 Het kan lang duren voordat tests zijn voltooid, wat de ontwikkeling en release van software vertraagt.
 
 Oplossing: 
-Automatiseer tests om de doorlooptijd te verkorten en gebruik parallelle testuitvoering om meerdere tests tegelijkertijd uit te voeren.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)
+Automatiseer tests om de doorlooptijd te verkorten en gebruik parallelle testuitvoering om meerdere tests tegelijkertijd uit te voeren.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)<sup>3</sup>
 
 
 Onvoldoende testdekking: 
@@ -117,21 +121,21 @@ Handmatige testtaken:
 Handmatige taken in het testproces kunnen fouten en vertragingen veroorzaken.
 
 Oplossing: 
-Automatiseer repetitieve handmatige taken, zoals regressietests, om menselijke fouten te minimaliseren en tijd te besparen.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)
+Automatiseer repetitieve handmatige taken, zoals regressietests, om menselijke fouten te minimaliseren en tijd te besparen.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.) <sup>3</sup>
 
 
 Gebrek aan testomgevingen: 
 Beperkte testomgevingen voor specifieke configuraties en platforms kunnen beperkingen opleggen aan tests.
 
 Oplossing: 
-Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen. [<sup>2</sup>](https://www.techtarget.com/searchstorage/definition/cloud-testing)
+Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen. [<sup>2</sup>](https://www.techtarget.com/searchstorage/definition/cloud-testing) <sup>3</sup>
 
 
 Onvoldoende testrapportage: 
 Gebrek aan gedetailleerde rapportage kan het moeilijk maken om problemen te identificeren en op te lossen.
 
 Oplossing: 
-Gebruik testbeheertools om uitgebreide rapporten te genereren en gegevens te analyseren voor betere inzichten.
+Gebruik testbeheertools om uitgebreide rapporten te genereren en gegevens te analyseren voor betere inzichten. <sup>3</sup>
 
 
 Klantinteracties simuleren in een testomgeving kan complex en tijdrovend zijn, met potentiële inconsistenties tussen ontwikkeling en productieomgevingen.
