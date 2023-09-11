@@ -6,6 +6,6 @@
 
 ### Hoofdvraag:
 
-### sub vragen:
+### subvragen:
 
 ***
