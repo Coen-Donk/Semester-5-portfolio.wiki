@@ -1,5 +1,16 @@
 # Introductie
 
+Qwinsoft B.V. is een ICT bedrijf dat een ERP module voor Business Central heeft ontworpen genaamd ‘OVO-vision’. OVO-vision is 
+ontworpen om Business Central beter te kunnen gebruiken in de ei- en pluimvee industrie. OVO-vision zorgt er ook voor dat 
+processen binnen deze industrie gemakkelijker uitbreidbaar en te onderhouden zijn. Qwinsoft maakt gebruik van test-driven 
+development om ervoor te zorgen dat hun product een goede kwaliteit heeft. Echter, op dit moment bestaan er maar een paar 
+integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die vroeger bij een klant werdt gebruikt. Sindsdien 
+wordt de database gebruikt als test-data maar deze database bevat veel data die verouderd is. Het voltooien van de integratietests
+neemt veel tijd in beslag en omdat het zo lang duurt is het niet mogelijk om al deze tests meer dan één keer op een dag te laten 
+draaien. 
+
+Het is mijn taak om deze problemen bij Qwinsoft op te lossen. Maar om dat te doen ben ik eerst van plan een onderzoek uit te voeren. De hoofdvraag van dit onderzoek is "Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
+gestelde standaarden en efficientie te verbeteren?". Ik verwacht op deze manier een duidelijker beeld te krijgen van wat er gedaan moet worden voordat ik begin aan het praktijk gedeelte. 
 ***
 
 # ONderzoeksvragen en onderzoeksmethode
@@ -26,4 +37,94 @@ impact van de verbeteringen van de testomgeving te beoordelen?
 
 6.  Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig 
 gegenereerde gegevens?
+
+Om deze vragen te beantwoorden maak ik gebruik van de DOT (Development Oriented Triangulation) framework. De DOT framework bevat meerdere strategieën om een onderzoek uit te voeren, die weer methodes hebben om deze strategieën goed uit te voeren. Deze methodes, en strategieën kunnen gevonden worden bij de deelvragen zelf. 
 ***
+
+## 1. Wat zijn de huidige problemen en botttlenecks binnen de bestaande testomgeving die opgelost moeten worden om efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
+
+### Interivew
+
+Questions for the interview
+
+1 Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
+2 Hebben jullie al ideeën waarom deze problemen zijn ontstaan?
+3 Hebben jullie al stappen ondernomen om deze problemen aan te pakken? Zo ja, welke?
+4 Zijn er beperkingen in de huidige tools of systemen die jullie gebruiken voor testen?
+5 Hoe communiceren jullie momenteel over testresultaten en problemen binnen de organisatie?
+6 Hoe hebben veranderingen in de manier waarop jullie software ontwikkelen invloed gehad op de manier waarop jullie testen en eventuele problemen die daaruit zijn voortgekomen?
+7 Zijn er specifieke uitdagingen bij het testen van nieuwe functies in vergelijking met het testen van bestaande functionaliteit?
+8 Hoe zouden jullie idealiter willen dat de testomgeving eruitziet om efficiënter te zijn en softwareaanpassingen grondiger te testen?
+9 Ervaart jullie team verschillende problemen bij verschillende versies van de software, met name bij de versies die nog worden onderhouden? 
+
+Resultaten van de interviews
+
+bevraagde
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+### Literatuur onderzoek
+
+Ik heb niet alleen interviews gehouden, maar ook online onderzoek gedaan om veelvoorkomende problemen en obstakels te vinden in bestaande testomgevingen, samen met mogelijke oplossingen. Mijn doel is om te onderzoeken of deze problemen vaker voorkomen en of deze oplossingen van nut kunnen zijn bij Qwinsoft. Hieronder zijn de resultaten te vinden van veel vorkomende problemen en mogelijke oplossingen daarvoor. 
+
+
+Traag testproces: 
+Het kan lang duren voordat tests zijn voltooid, wat de ontwikkeling en release van software vertraagt.
+
+Oplossing: 
+Automatiseer tests om de doorlooptijd te verkorten en gebruik parallelle testuitvoering om meerdere tests tegelijkertijd uit te voeren.[<sup>1</sup>](https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.)
+
+
+Onvoldoende testdekking: 
+Niet alle mogelijke scenario's en randgevallen worden getest, waardoor potentiële problemen in productie kunnen optreden.
+
+Oplossing: 
+Identificeer kritieke gebieden van de software en implementeer gerichte testcases om deze beter te dekken. Gebruik code-analyse om ongeteste code op te sporen. 
+
+
+Complexiteit van testdata: 
+Het genereren en beheren van realistische testgegevens kan tijdrovend en moeilijk zijn.
+
+Oplossing: 
+Gebruik gegevensgeneratietools en scripts om testdata efficiënt te genereren en te beheren.
+
+
+Handmatige testtaken: 
+Handmatige taken in het testproces kunnen fouten en vertragingen veroorzaken.
+
+Oplossing: 
+Automatiseer repetitieve handmatige taken, zoals regressietests, om menselijke fouten te minimaliseren en tijd te besparen.
+
+
+Gebrek aan testomgevingen: 
+Beperkte testomgevingen voor specifieke configuraties en platforms kunnen beperkingen opleggen aan tests.
+
+Oplossing: 
+Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen.
+
+
+Onvoldoende testrapportage: 
+Gebrek aan gedetailleerde rapportage kan het moeilijk maken om problemen te identificeren en op te lossen.
+
+Oplossing: 
+Gebruik testbeheertools om uitgebreide rapporten te genereren en gegevens te analyseren voor betere inzichten.
+
+
+Klantinteracties simuleren in een testomgeving kan complex en tijdrovend zijn, met potentiële inconsistenties tussen ontwikkeling en productieomgevingen.
+
+Oplossing:
+Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, waardoor een geïsoleerde en reproduceerbare omgeving wordt gecreëerd voor het simuleren van klantinteracties. Dit verbetert de betrouwbaarheid en consistentie van tests en maakt het gemakkelijker om verschillende scenario's te testen.
+***
+
+Bronnen 
+
+[1] https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
+
+[4 ]https://docs.docker.com/get-started/overview/
