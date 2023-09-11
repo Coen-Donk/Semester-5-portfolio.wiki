@@ -141,7 +141,7 @@ Gebruik testbeheertools om uitgebreide rapporten te genereren en gegevens te ana
 Klantinteracties simuleren in een testomgeving kan complex en tijdrovend zijn, met potentiële inconsistenties tussen ontwikkeling en productieomgevingen.
 
 Oplossing:
-Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, waardoor een geïsoleerde en reproduceerbare omgeving wordt gecreëerd voor het simuleren van klantinteracties. Dit verbetert de betrouwbaarheid en consistentie van tests en maakt het gemakkelijker om verschillende scenario's te testen.
+Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, waardoor een geïsoleerde en reproduceerbare omgeving wordt gecreëerd voor het simuleren van klantinteracties. Dit verbetert de betrouwbaarheid en consistentie van tests en maakt het gemakkelijker om verschillende scenario's te testen. [<sup>4</sup>](https://docs.docker.com/get-started/overview/)
 ***
 
 Bronnen 
