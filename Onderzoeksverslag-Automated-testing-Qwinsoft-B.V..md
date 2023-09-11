@@ -118,7 +118,7 @@ Gebrek aan testomgevingen:
 Beperkte testomgevingen voor specifieke configuraties en platforms kunnen beperkingen opleggen aan tests.
 
 Oplossing: 
-Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen.
+Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen. [<sup>2</sup>](https://www.techtarget.com/searchstorage/definition/cloud-testing)
 
 
 Onvoldoende testrapportage: 
@@ -138,4 +138,6 @@ Bronnen
 
 [1] https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
 
-[4 ]https://docs.docker.com/get-started/overview/
+[2] https://www.techtarget.com/searchstorage/definition/cloud-testing
+
+[4] https://docs.docker.com/get-started/overview/
