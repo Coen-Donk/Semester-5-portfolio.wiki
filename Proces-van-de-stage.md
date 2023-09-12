@@ -1,12 +1,12 @@
 # Introductie
 
-Tijdens deze stageperiode werk ik bij het bedrijf Qwinsoft B.V. aan een ERP product genaamt: OVO-vision. Ik ben verantwoordelijk voor het verbeteren en versnellen van de test omgeving die Qwinsoft gebruikt. OVO-vision is geschreven in de programmeer taal AL binnen de omgeving Business Central. 
+Tijdens deze stageperiode werk ik bij het bedrijf Qwinsoft B.V. aan een ERP product genaamd: OVO-vision. Ik ben verantwoordelijk voor het verbeteren en versnellen van de test omgeving die Qwinsoft gebruikt. OVO-vision is geschreven in de programmeer taal AL binnen de omgeving Business Central. 
 
 # Project Plan
 
 ## Set up
 
-Om een goed begin te maken met mijn project plan heb ik informatie vanuit mijn project voorstel gebruikt als basis voor mijn project plan. In de eerste dagen heb ik geprobeerd zo veel mogelijk vragen te beantwoorden zodat ik niet te lang vast hing op stukken. Ik merkte dat de scope die ik had gesteld samen met het bedrijf te vaag was, dus heb ik verdere vragen gesteld aan mijn stagebegeleider en product owner (Verder PO genoemt).
+Om een goed begin te maken met mijn project plan heb ik informatie vanuit mijn project voorstel gebruikt als basis voor mijn project plan. In de eerste dagen heb ik geprobeerd zo veel mogelijk vragen te beantwoorden zodat ik niet te lang vast hing op stukken. Ik merkte dat de scope die ik had gesteld samen met het bedrijf te vaag was, dus heb ik verdere vragen gesteld aan mijn stagebegeleider en product owner (Verder PO genoemd).
 
 ## Scope
 
@@ -24,7 +24,5 @@ Nadat ik deze scope had verduidelijkt, heb ik de rest van mijn project plan afge
 
 Nadat ik mijn project proposal had ingeleverd ben ik direct doorgegaan met mijn onderzoek. Ik heb het zo opgesteld dat ik van heel breed en vaag, langzaam naar heel klein en duidelijk ga. Op deze manier probeer ik het probleem in de code te vinden, zodat als ik aan de slag kan ik direct aan het goede ga werken in plaats van rondzoeken naar wat ik wil gaan doen. 
 
-Ik heb hiervoor een interview uitgevoert om deelvraag 1 te beantwoorden, dit is te vinden hier.
-
-### PASTE LINK TO RESEARCH REPORT HEERE!!!. 
+Ik heb hiervoor een interview uitgevoerd om deelvraag 1 te beantwoorden, dit is te vinden [hier](https://github.com/Coen-Donk/Semester-5-portfolio/wiki/Onderzoeksverslag-Automated-testing-Qwinsoft-B.V.#1-wat-zijn-de-huidige-problemen-en-bottlenecks-binnen-de-bestaande-testomgeving-die-opgelost-moeten-worden-om-effici%C3%ABntie-te-verbeteren-en-aanpassingen-in-de-software-grondiger-te-testen).
 
