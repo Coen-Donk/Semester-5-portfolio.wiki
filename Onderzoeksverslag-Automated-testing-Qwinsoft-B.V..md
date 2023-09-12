@@ -176,7 +176,7 @@ Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed geke
 
 - Shared fixture. Dit betekent dat de test data aangemaakt wordt door de tests en ook gebruikt wordt door meerdere tests. Dit kan meer tijd kosten en er moet meer nagedacht worden over wat voor data gegenereerd moet worden bij iedere test. Dit kan ook een Prebuilt fixture zijn die door meerdere tests gebruikt wordt.
 
-- fesh fixture. Dit betekent dat de data voor en door maar één test wordt gebruikt. 
+- fresh fixture. Dit betekent dat de data voor en door maar één test wordt gebruikt. 
 
 Er is hier geen "beste" uit, maar er wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. het nadeel is dat de data die gebruikt wordt om te testen, heel simpel veranderd kan worden maar wel dingen breekt. Shared fixture is eigenlijk hetzelfde geval in theorie, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die wel van hetzelfde type is. 
 
