@@ -165,6 +165,21 @@ Kortom, het probleem qua testing is ontstaan uit een gebrek aan testing mogelijk
 
 ## 2. Wat zijn de beste strategieën en technieken voor het ontwerpen en implementeren van unit tests?
 
+De manier van testing binnen AL verschilt niet veel van de manier van testing binnen andere talen merk ik. AL bevat net zoals bijvoorbeeld C# unit tests, integration tests en regression tests. 
+
+Daarom blijkt uit mijn onderzoek dat er wel bepaalde technieken geadviseerd worden en afgeraden worden en deze zijn niet gelimiteerd aan alleen AL. 
+
+Onderzoek welke methode van test-data de beste methode is op wat er getest wordt:
+Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed gekeken worden naar hoe lang deze data moet bestaan, van welke test data setup design patterns (test fisture design patterns) moet je gebruik maken? Er zijn er drie:
+
+- Prebuilt fixture. Dit betekent dat de data altijd bestaat en waarschijnlijk in een database zit. Dit is snel, maar stel er gebeurt een aanpassing in de database om wat voor reden dan ook is er een risico dat tests beïvloed worden of zelfs kapot gaan. 
+
+- Shared fixture. Dit betekent dat de test data aangemaakt wordt door de tests en ook gebruikt wordt door meerdere tests. Dit kan meer tijd kosten en er moet meer nagedacht worden over wat voor data gegenereerd moet worden bij iedere test. Dit kan ook een Prebuilt fixture zijn die door meerdere tests gebruikt wordt.
+
+- fesh fixture. Dit betekent dat de data voor en door maar één test wordt gebruikt. 
+
+
+
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, Geraadpleegt op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
