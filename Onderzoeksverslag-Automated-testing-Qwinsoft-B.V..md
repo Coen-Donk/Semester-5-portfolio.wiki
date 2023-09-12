@@ -178,6 +178,18 @@ Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed geke
 
 - fesh fixture. Dit betekent dat de data voor en door maar één test wordt gebruikt. 
 
+Er is hier geen "beste" uit, maar er wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. het nadeel is dat de data die gebruikt wordt om te testen, heel simpel veranderd kan worden maar wel dingen breekt. Shared fixture is eigenlijk hetzelfde geval in theorie, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die wel van hetzelfde type is. 
+
+Een andere tip die gegeven wordt bij het schrijven van tests is om een wens te vertallen naar test plan en die weer te vertalen naar test ontwerp. 
+
+Dit houdt in om gebruik te maken van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierin is [FEATURE] welke test er gemaakt wordt en wat dit gebruikt om te testen, [SCENARIO] is wat er gebeurt tijdens het testen, [GIVEN] welke data is er nodig om deze test goed te laten runnen, [WHEN] waar exact in het pad wordt iets gecontroleerd, [THEN] wat er gebeurt als het goed gaat (of fout!).
+
+door deze informatie in comments in de code te zetten is het zelfs voor iemand die geen programmeur is, duidelijk wat er precies gebeurt en waar en wat er getest wordt. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code voor geschreven te worden. Dit is een groot voordeel als er gebruik gemaakt wordt van test-driven development. Tests kunnen al een frame hebben voordat de funcionaliteit zelf er is.
+
+Via deze methode is het ook ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
+
+Wat afgeraden wordt (meestal) is om te proberen te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken, en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie, en voor deze zo goed mogelijk te testen wat goed gaat en waar het juist fout moet gaan.
+
 
 
 Bronnen 
