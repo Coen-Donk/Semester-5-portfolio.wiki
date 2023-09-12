@@ -187,6 +187,12 @@ Een andere tip die wordt gegeven bij het schrijven van tests is om een wens te v
 
 Wat wordt afgeraden is om te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie en deze zo goed mogelijk te testen op zowel succesvolle als falende scenario's.
 
+### Test wat echt bestaat
+
+Het is van essentieel belang om ervoor te zorgen dat de testdata en scenario's die worden gebruikt in de tests overeenkomen met hoe een gebruiker de applicatie in de echte wereld zal gebruiken. Door de tests te baseren op realistische situaties en gegevens, kunt je ervoor zorgen dat de tests accuraat zijn, de werking van de applicatie weerspiegelen en potentiële problemen identificeren die gebruikers kunnen tegenkomen.
+
+Hierdoor wordt de validiteit en relevantie van je tests vergroot, en kunnen ze effectiever bijdragen aan het waarborgen van de kwaliteit en betrouwbaarheid van de applicatie. Het zorgt er ook voor dat de tests bruikbare feedback opleveren die ontwikkelaars kunnen helpen om de applicatie te verbeteren op een manier die aansluit bij de behoeften van de gebruikers.
+
 *** 
 
 Bronnen 
