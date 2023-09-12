@@ -1,5 +1,7 @@
 # Introductie
 
+Tijdens deze stageperiode werk ik bij het bedrijf Qwinsoft B.V. aan een ERP product genaamt: OVO-vision. Ik ben verantwoordelijk voor het verbeteren en versnellen van de test omgeving die Qwinsoft gebruikt. OVO-vision is geschreven in de programmeer taal AL binnen de omgeving Business Central. 
+
 # Project Plan
 
 ## Set up
