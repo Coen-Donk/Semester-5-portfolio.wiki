@@ -186,6 +186,9 @@ Er is hier geen "beste" aanpak, maar het wordt afgeraden om alleen maar de Prebu
 Een andere tip die wordt gegeven bij het schrijven van tests is om een wens te vertalen naar een testplan en dat vervolgens te vertalen naar testontwerp. Dit betekent het gebruik van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierbij staat [FEATURE] voor de test die wordt gemaakt en wat deze gebruikt om te testen, [SCENARIO] beschrijft wat er gebeurt tijdens het testen, [GIVEN] geeft aan welke data nodig is om deze test goed te laten verlopen, [WHEN] geeft aan waar precies in het pad iets wordt gecontroleerd, en [THEN] beschrijft wat er gebeurt als het goed gaat (of fout gaat!). Door deze informatie in opmerkingen in de code te zetten, is het zelfs voor iemand die geen programmeur is duidelijk wat er precies gebeurt en wat er wordt getest. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code te worden geschreven. Dit is een groot voordeel als er gebruik wordt gemaakt van test-driven development. Tests kunnen al een frame hebben voordat de functionaliteit zelf er is. Via deze methode is het ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
 
 Wat wordt afgeraden is om te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie en deze zo goed mogelijk te testen op zowel succesvolle als falende scenario's.
+
+*** 
+
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, Geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
