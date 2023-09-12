@@ -165,40 +165,27 @@ Kortom, het probleem qua testing is ontstaan uit een gebrek aan testing mogelijk
 
 ## 2. Wat zijn de beste strategieën en technieken voor het ontwerpen en implementeren van unit tests?
 
-De manier van testing binnen AL verschilt niet veel van de manier van testing binnen andere talen merk ik. AL bevat net zoals bijvoorbeeld C# unit tests, integration tests en regression tests. 
+De manier van testen in AL verschilt niet veel van de manier van testen in andere talen. AL bevat, net als bijvoorbeeld C#, unit tests, integratietests en regressietests.
 
-Daarom blijkt uit mijn onderzoek dat er wel bepaalde technieken geadviseerd worden en afgeraden worden en deze zijn niet gelimiteerd aan alleen AL. 
+Mijn onderzoek heeft aangetoond dat bepaalde technieken worden geadviseerd en andere worden afgeraden, en deze beperken zich niet tot alleen AL.
 
-### Design patterns
+### Design patterns:
 
-Onderzoek welke methode van test-data de beste methode is op wat er getest wordt:
-Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed gekeken worden naar hoe lang deze data moet bestaan, van welke test data setup design patterns (test fixture design patterns) moet je gebruik maken? Er zijn er drie:
+Onderzoek welke methode van testdata de beste is op basis van wat er wordt getest. Elke test heeft testdata nodig, dat is duidelijk. Maar er moet goed worden gekeken naar hoe lang deze data moet blijven bestaan en welke testdata-setup design patronen (testfixture design patronen) moeten worden gebruikt. Er zijn er drie:
 
-- Prebuilt fixture. Dit betekent dat de data altijd bestaat en waarschijnlijk in een database zit. Dit is snel, maar stel er gebeurt een aanpassing in de database om wat voor reden dan ook is er een risico dat tests beïnvloed worden of zelfs kapot gaan. 
+Prebuilt fixture: Dit betekent dat de data altijd beschikbaar is en waarschijnlijk in een database staat. Dit is snel, maar als er om welke reden dan ook wijzigingen in de database worden aangebracht, bestaat het risico dat tests worden beïnvloed of zelfs worden beschadigd.
 
-- Shared fixture. Dit betekent dat de test data aangemaakt wordt door de tests en ook gebruikt wordt door meerdere tests. Dit kan meer tijd kosten en er moet meer nagedacht worden over wat voor data gegenereerd moet worden bij iedere test. Dit kan ook een Prebuilt fixture zijn die door meerdere tests gebruikt wordt.
+Shared fixture: Dit betekent dat de testdata wordt aangemaakt door de tests en ook wordt gebruikt door meerdere tests. Dit kan meer tijd kosten en vereist meer denkwerk over welke data moet worden gegenereerd voor elke test. Dit kan ook een Prebuilt fixture zijn die door meerdere tests wordt gebruikt. Soms wordt zelfs een mock-data generator gebruikt. Deze generators bevatten "seeds" die ervoor zorgen dat ze wel willekeurige data genereren, maar dezelfde data wordt gegenereerd bij dezelfde "seeds". Op deze manier kan worden onderzocht wat er misging als de test mislukt.
 
-Hier wordt soms zelfs een mock-data generator voor gebruikt. Deze generators bevatten "seeds" die ervoor zorgen dat ze wel random data genereren, maar dezelfde data wordt gegenereerd bij dezelfde "seeds". Op deze manier kan er wel onderzocht worden wat er mis ging als de test faalt. 
+Fresh fixture: Dit betekent dat de data alleen wordt gebruikt voor en door één test.
 
-- fresh fixture. Dit betekent dat de data voor en door maar één test wordt gebruikt. 
+Er is hier geen "beste" aanpak, maar het wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. Het nadeel is dat de data die wordt gebruikt om te testen, heel eenvoudig kan veranderen maar wel problemen kan veroorzaken. Shared fixture is in theorie eigenlijk hetzelfde, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die van hetzelfde type is.
 
-Er is hier geen "beste" uit, maar er wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. het nadeel is dat de data die gebruikt wordt om te testen, heel simpel veranderd kan worden maar wel dingen breekt. Shared fixture is eigenlijk hetzelfde geval in theorie, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die wel van hetzelfde type is. 
+### Wens vertalen naar test:
 
-### Wens vertalen naar test
-Een andere tip die gegeven wordt bij het schrijven van tests is om een wens te vertalen naar test plan en die weer te vertalen naar test ontwerp. 
+Een andere tip die wordt gegeven bij het schrijven van tests is om een wens te vertalen naar een testplan en dat vervolgens te vertalen naar testontwerp. Dit betekent het gebruik van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierbij staat [FEATURE] voor de test die wordt gemaakt en wat deze gebruikt om te testen, [SCENARIO] beschrijft wat er gebeurt tijdens het testen, [GIVEN] geeft aan welke data nodig is om deze test goed te laten verlopen, [WHEN] geeft aan waar precies in het pad iets wordt gecontroleerd, en [THEN] beschrijft wat er gebeurt als het goed gaat (of fout gaat!). Door deze informatie in opmerkingen in de code te zetten, is het zelfs voor iemand die geen programmeur is duidelijk wat er precies gebeurt en wat er wordt getest. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code te worden geschreven. Dit is een groot voordeel als er gebruik wordt gemaakt van test-driven development. Tests kunnen al een frame hebben voordat de functionaliteit zelf er is. Via deze methode is het ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
 
-Dit houdt in om gebruik te maken van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierin is [FEATURE] welke test er gemaakt wordt en wat dit gebruikt om te testen, [SCENARIO] is wat er gebeurt tijdens het testen, [GIVEN] welke data is er nodig om deze test goed te laten runnen, [WHEN] waar exact in het pad wordt iets gecontroleerd, [THEN] wat er gebeurt als het goed gaat (of fout!).
-
-door deze informatie in comments in de code te zetten is het zelfs voor iemand die geen programmeur is, duidelijk wat er precies gebeurt en waar en wat er getest wordt. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code voor geschreven te worden. Dit is een groot voordeel als er gebruik gemaakt wordt van test-driven development. Tests kunnen al een frame hebben voordat de functionaliteit zelf er is.
-
-Via deze methode is het ook ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
-
-Wat afgeraden wordt (meestal) is om te proberen te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken, en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie, en voor deze zo goed mogelijk te testen wat goed gaat en waar het juist fout moet gaan.
-
-### Test wat echt bestaat
-
-Als laatste moet er gekeken worden dat de data die gebruikt wordt ook accuraat is naar hoe een gebruiker de applicatie zal gebruiken.
-
+Wat wordt afgeraden is om te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie en deze zo goed mogelijk te testen op zowel succesvolle als falende scenario's.
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, Geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
