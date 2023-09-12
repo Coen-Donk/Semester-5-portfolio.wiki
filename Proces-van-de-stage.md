@@ -22,5 +22,7 @@ Nadat ik deze scope had verduidelijkt, heb ik de rest van mijn project plan afge
 
 Nadat ik mijn project proposal had ingeleverd ben ik direct doorgegaan met mijn onderzoek. Ik heb het zo opgesteld dat ik van heel breed en vaag, langzaam naar heel klein en duidelijk ga. Op deze manier probeer ik het probleem in de code te vinden, zodat als ik aan de slag kan ik direct aan het goede ga werken in plaats van rondzoeken naar wat ik wil gaan doen. 
 
-Ik heb hiervoor een interview uitgevoert om deelvraag 1 te beantwoorden, dit is te vinden in ### PASTE LINK TO RESEARCH REPORT HEERE!!!. 
+Ik heb hiervoor een interview uitgevoert om deelvraag 1 te beantwoorden, dit is te vinden hier.
+
+### PASTE LINK TO RESEARCH REPORT HEERE!!!. 
 
