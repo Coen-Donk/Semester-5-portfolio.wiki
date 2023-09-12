@@ -73,24 +73,39 @@ bevraagde [Naam]
 
 Antwoorden:
 
-1
+1 De tests die zijn geschreven duren gewoon te lang. De tests zijn afhankelijk van de database. Soms moet de database zelfs aangepast worden alleen om een test te laten runnen. En omdat de database is aangepast voor test A, moet werkt test B weer niet en moet het weer aangepast worden.
 
-2
+2 Onderhoud is niet goed geweest, en vorige versies lieten testing gelimiteerd tot helemaal niet toe. De eerste versie stond testing niet toe, en was nogal moeilijk om mee te werken (Hier werd C/AL gebruikt). Bij versie 8 ongeveer werd er gedeeltelijk testing toegestaan maar deze kon nog niet geautomatiseerd worden. Uiteindelijk moest het project overgezet worden naar AL (Opvolger van C/AL) die wel testing toe liet, maar er was zo veel werk te doen naast het testen dat er geen aandacht aan geschonken is. Nu is die tijd er wel 
 
-3
+3 Er zijn al tests geschreven, maar deze zijn gelimiteerd tot maar één app in specifiek. Er wordt ook gewerkt aan een mock data generator voor de test data maar deze is nog niet af.
 
-4
+4 Op hierboven benoemde problemen na, niet. Business Central staat testing toe, de code die nu geschreven is staat het qua isolatie niet toe.  
 
-5
+5 Tests worden gecommuniceerd via mail, en alleen als een persoon er om vraagt of er verantwoordelijk voor is. Er wordt gewerkt om de transitie naar DevOps te maken
 
-6
+6 Deze vraag werd al beantwoord in vraag 2
 
-7
+7 Nee, de nieuwe functionaliteit is gemakkelijker om te testen. De oude functionaliteit zit nog in elkaar gewoven en het is dus moeilijk tot onmogelijk om een geïsoleerd stukje code te testen omdat deze gewoon nog niet bestaan.
 
-8
+8 Een testomgeving die toe staat om: Gemakkelijk snelle tests toe te voegen, met een database die klaar staat voor alle tests met accurate test data.
 
-9
+9  Er zijn nog maar twee klanten die oudere versies draaien. Versie 5 wordt niet getest omdat het gewoon niet kan, de versie van 2018 wordt ook niet getest, en alles van 21 en verder wordt wel getest.
+
 ### Samenvatting resultaten interviews
+
+In de interviews werd al snel duidelijk wat de problemen zijn binnen de bestaande omgeving en hoe deze zijn ontstaan.
+
+Zoals al bekend was, vanwege onderzoek binnen de scope, was dat de tests gewoon te lang duren en afhankelijk zijn van de database. Maar er is ook naar voren gekomen dat de database van tijd tot tijd aangepast wordt om bepaalde tests te kunnen uitvoeren; andere tests breken dan weer en daarvoor moet de database ook weer aangepast worden.
+
+Deze problemen zijn gedeeltelijk ontstaan door achterstallig onderhoud, maar ook omdat eerdere versies van de programmeertaal testing nauwelijks toelieten. Automated testing is iets wat helemaal nieuw is. De oude functionaliteit (geschreven vóór versie 13 en gedeeltelijk afkomstig uit C/AL) is dus sterk verweven met de overige code. Het is niet mogelijk om geïsoleerde stukken code te testen omdat deze afhankelijk zijn van andere code. Voor nieuwe tests is het wel mogelijk om te testen en wordt dit zo ver mogelijk ook gedaan.
+
+Er zijn nog versies die gebruikt worden door klanten die tests nauwelijks toelaten, en hier worden dus ook geen tests voor geschreven.
+
+Er zijn wel al stappen gezet om deze problemen op te lossen. Er zijn tests geschreven en er wordt gewerkt aan een mock-data generator. Het probleem is dat de tests die zijn geschreven binnen één bepaalde app vallen, en de mock-data generator heeft nog werk nodig voordat deze gebruikt kan worden.
+
+De communicatie over de tests die werken verloopt nu via e-mail, maar er zijn stappen gezet om dit over te zetten naar DevOps.
+
+De gewenste verbetering is dus dat nieuwe tests gemakkelijk toegevoegd kunnen worden, snel zijn en er een database aanwezig is die niet aangepast hoeft te worden om de tests te laten werken.
 
 
 ### Literatuur onderzoek
