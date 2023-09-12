@@ -15,12 +15,12 @@ gestelde standaarden en efficiëntie te verbeteren?". Ik verwacht op deze manier
 
 # Onderzoeksvragen en onderzoeksmethode
 
-### Hoofdvraag:
+## Hoofdvraag:
 
 Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
 gestelde standaarden en efficiëntie te verbeteren?
 
-### subvragen:
+## subvragen:
 
 1. Wat zijn de huidige problemen en bottlenecks binnen de bestaande testomgeving die opgelost moeten worden om 
 efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
@@ -44,9 +44,9 @@ Om deze vragen te beantwoorden maak ik gebruik van de DOT (Development Oriented 
 
 ## 1. Wat zijn de huidige problemen en bottlenecks binnen de bestaande testomgeving die opgelost moeten worden om efficiëntie te verbeteren en aanpassingen in de software grondiger te testen?
 
-### Interview
+## Interview
 
-Vragen voor de interview
+### Vragen voor de interview
 
 1. Welke problemen ondervinden jullie momenteel bij het testen van software-aanpassingen en hoe beïnvloeden deze de efficiëntie?
 
@@ -67,9 +67,7 @@ Vragen voor de interview
 9. Ervaart jullie team verschillende problemen bij verschillende versies van de software, met name bij de versies die nog worden onderhouden? 
 
 
-Resultaten van de interviews
-
-bevraagde [Naam]
+### Resultaten van de interviews
 
 Antwoorden:
 
