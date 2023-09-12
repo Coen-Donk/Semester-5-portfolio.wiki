@@ -2,9 +2,9 @@
 
 Qwinsoft B.V. is een ICT bedrijf dat een ERP module voor Business Central heeft ontworpen genaamd ‘OVO-vision’. OVO-vision is 
 ontworpen om Business Central beter te kunnen gebruiken in de ei- en pluimvee industrie. OVO-vision zorgt er ook voor dat 
-processen binnen deze industrie gemakkelijker uitbreidbaar en te onderhouden zijn. Qwinsoft maakt gebruik van test-driven 
+processen binnen deze industrie gemakkelijker uitbreid baar en te onderhouden zijn. Qwinsoft maakt gebruik van test-driven 
 development om ervoor te zorgen dat hun product een goede kwaliteit heeft. Echter, op dit moment bestaan er maar een paar 
-integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die vroeger bij een klant werdt gebruikt. Sindsdien 
+integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die vroeger bij een klant werd gebruikt. Sindsdien 
 wordt de database gebruikt als test-data maar deze database bevat veel data die verouderd is. Het voltooien van de integratietests
 neemt veel tijd in beslag en omdat het zo lang duurt is het niet mogelijk om al deze tests meer dan één keer op een dag te laten 
 draaien. 
@@ -143,7 +143,7 @@ Gebrek aan testomgevingen:
 Beperkte testomgevingen voor specifieke configuraties en platforms kunnen beperkingen opleggen aan tests.
 
 Oplossing: 
-Maak gebruik van cloudgebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen. [<sup>2</sup>](https://www.techtarget.com/searchstorage/definition/cloud-testing) <sup>3</sup>
+Maak gebruik van Cloud gebaseerde testomgevingen die schaalbaarheid bieden en verschillende configuraties ondersteunen. [<sup>2</sup>](https://www.techtarget.com/searchstorage/definition/cloud-testing) <sup>3</sup>
 
 
 Onvoldoende testrapportage: 
@@ -172,9 +172,9 @@ Daarom blijkt uit mijn onderzoek dat er wel bepaalde technieken geadviseerd word
 ### Design patterns
 
 Onderzoek welke methode van test-data de beste methode is op wat er getest wordt:
-Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed gekeken worden naar hoe lang deze data moet bestaan, van welke test data setup design patterns (test fisture design patterns) moet je gebruik maken? Er zijn er drie:
+Iedere test heeft test-data nodig, zo ver is duidelijk. Alleen moet er goed gekeken worden naar hoe lang deze data moet bestaan, van welke test data setup design patterns (test fixture design patterns) moet je gebruik maken? Er zijn er drie:
 
-- Prebuilt fixture. Dit betekent dat de data altijd bestaat en waarschijnlijk in een database zit. Dit is snel, maar stel er gebeurt een aanpassing in de database om wat voor reden dan ook is er een risico dat tests beïvloed worden of zelfs kapot gaan. 
+- Prebuilt fixture. Dit betekent dat de data altijd bestaat en waarschijnlijk in een database zit. Dit is snel, maar stel er gebeurt een aanpassing in de database om wat voor reden dan ook is er een risico dat tests beïnvloed worden of zelfs kapot gaan. 
 
 - Shared fixture. Dit betekent dat de test data aangemaakt wordt door de tests en ook gebruikt wordt door meerdere tests. Dit kan meer tijd kosten en er moet meer nagedacht worden over wat voor data gegenereerd moet worden bij iedere test. Dit kan ook een Prebuilt fixture zijn die door meerdere tests gebruikt wordt.
 
@@ -185,22 +185,26 @@ Hier wordt soms zelfs een mock-data generator voor gebruikt. Deze generators bev
 Er is hier geen "beste" uit, maar er wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. het nadeel is dat de data die gebruikt wordt om te testen, heel simpel veranderd kan worden maar wel dingen breekt. Shared fixture is eigenlijk hetzelfde geval in theorie, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die wel van hetzelfde type is. 
 
 ### Wens vertalen naar test
-Een andere tip die gegeven wordt bij het schrijven van tests is om een wens te vertallen naar test plan en die weer te vertalen naar test ontwerp. 
+Een andere tip die gegeven wordt bij het schrijven van tests is om een wens te vertalen naar test plan en die weer te vertalen naar test ontwerp. 
 
 Dit houdt in om gebruik te maken van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierin is [FEATURE] welke test er gemaakt wordt en wat dit gebruikt om te testen, [SCENARIO] is wat er gebeurt tijdens het testen, [GIVEN] welke data is er nodig om deze test goed te laten runnen, [WHEN] waar exact in het pad wordt iets gecontroleerd, [THEN] wat er gebeurt als het goed gaat (of fout!).
 
-door deze informatie in comments in de code te zetten is het zelfs voor iemand die geen programmeur is, duidelijk wat er precies gebeurt en waar en wat er getest wordt. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code voor geschreven te worden. Dit is een groot voordeel als er gebruik gemaakt wordt van test-driven development. Tests kunnen al een frame hebben voordat de funcionaliteit zelf er is.
+door deze informatie in comments in de code te zetten is het zelfs voor iemand die geen programmeur is, duidelijk wat er precies gebeurt en waar en wat er getest wordt. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code voor geschreven te worden. Dit is een groot voordeel als er gebruik gemaakt wordt van test-driven development. Tests kunnen al een frame hebben voordat de functionaliteit zelf er is.
 
 Via deze methode is het ook ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
 
 Wat afgeraden wordt (meestal) is om te proberen te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken, en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie, en voor deze zo goed mogelijk te testen wat goed gaat en waar het juist fout moet gaan.
 
+### Test wat echt bestaat
+
+Als laatste moet er gekeken worden dat de data die gebruikt wordt ook accuraat is naar hoe een gebruiker de applicatie zal gebruiken.
+
 Bronnen 
 
-[1] 7 Augustus, 2023, Parallel Testing, Geraadpleegt op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
+[1] 7 Augustus, 2023, Parallel Testing, Geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
 
-[2] Wesley Chai, Februari 2021, Cloud Testing, Geraadpleegt op 11/09/2023 van https://www.techtarget.com/searchstorage/definition/cloud-testing
+[2] Wesley Chai, Februari 2021, Cloud Testing, Geraadpleegd op 11/09/2023 van https://www.techtarget.com/searchstorage/definition/cloud-testing
 
-[3] Van Vugt, Luc, Automated Testing in MIcrosoft Dynamics 365 Business Central, Packt, 10 December 2021
+[3] Van Vugt, Luc, Automated Testing in Microsoft Dynamics 365 Business Central, Packt, 10 December 2021
 
 [4] https://docs.docker.com/get-started/overview/
