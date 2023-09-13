@@ -169,9 +169,9 @@ De manier van testen in AL verschilt niet veel van de manier van testen in ander
 
 Mijn onderzoek heeft aangetoond dat bepaalde technieken worden geadviseerd en andere worden afgeraden, en deze beperken zich niet tot alleen AL.
 
-## Good practices
+### Good practices
 
-### Design patterns:
+#### Design patterns:
 
 Onderzoek welke methode van testdata de beste is op basis van wat er wordt getest. Elke test heeft testdata nodig, dat is duidelijk. Maar er moet goed worden gekeken naar hoe lang deze data moet blijven bestaan en welke testdata-setup design patronen (testfixture design patronen) moeten worden gebruikt. Er zijn er drie:
 
@@ -183,19 +183,19 @@ Fresh fixture: Dit betekent dat de data alleen wordt gebruikt voor en door één
 
 Er is hier geen "beste" aanpak, maar het wordt afgeraden om alleen maar de Prebuilt fixture te gebruiken. Het nadeel is dat de data die wordt gebruikt om te testen, heel eenvoudig kan veranderen maar wel problemen kan veroorzaken. Shared fixture is in theorie eigenlijk hetzelfde, maar het is wel mogelijk om gemakkelijk nieuwe data te genereren die van hetzelfde type is.
 
-### Wens vertalen naar test:
+#### Wens vertalen naar test:
 
 Een andere tip die wordt gegeven bij het schrijven van tests is om een wens te vertalen naar een testplan en dat vervolgens te vertalen naar testontwerp. Dit betekent het gebruik van [FEATURE] [SCENARIO] [GIVEN] [WHEN] [THEN]. Hierbij staat [FEATURE] voor de test die wordt gemaakt en wat deze gebruikt om te testen, [SCENARIO] beschrijft wat er gebeurt tijdens het testen, [GIVEN] geeft aan welke data nodig is om deze test goed te laten verlopen, [WHEN] geeft aan waar precies in het pad iets wordt gecontroleerd, en [THEN] beschrijft wat er gebeurt als het goed gaat (of fout gaat!). Door deze informatie in opmerkingen in de code te zetten, is het zelfs voor iemand die geen programmeur is duidelijk wat er precies gebeurt en wat er wordt getest. Hierdoor is het skelet van de test er eigenlijk al, en hoeft er alleen maar code te worden geschreven. Dit is een groot voordeel als er gebruik wordt gemaakt van test-driven development. Tests kunnen al een frame hebben voordat de functionaliteit zelf er is. Via deze methode is het ook makkelijker om tests te schrijven voor iets wat moet falen, wat ook belangrijk is binnen testing.
 
 Wat wordt afgeraden is om te streven naar 100% code coverage. Dit is namelijk moeilijk te bereiken en heeft geen voordeel om te bereiken. Het beste is om te streven naar coverage van de code die functioneel is binnen de applicatie en deze zo goed mogelijk te testen op zowel succesvolle als falende scenario's.
 
-### Test wat echt bestaat
+#### Test wat echt bestaat
 
 Het is van essentieel belang om ervoor te zorgen dat de testdata en scenario's die worden gebruikt in de tests overeenkomen met hoe een gebruiker de applicatie in de echte wereld zal gebruiken. Door de tests te baseren op realistische situaties en gegevens, kunt je ervoor zorgen dat de tests accuraat zijn, de werking van de applicatie weerspiegelen en potentiële problemen identificeren die gebruikers kunnen tegenkomen.
 
 Hierdoor wordt de validiteit en relevantie van je tests vergroot, en kunnen ze effectiever bijdragen aan het waarborgen van de kwaliteit en betrouwbaarheid van de applicatie. Het zorgt er ook voor dat de tests bruikbare feedback opleveren die ontwikkelaars kunnen helpen om de applicatie te verbeteren op een manier die aansluit bij de behoeften van de gebruikers.
 
-## Bad practices
+### Bad practices
 
 Iets wat vaak voorkomt en sterk wordt afgeraden door veel programmeurs, is het schrijven van te grote tests. Hoewel het belangrijk is om een uitgebreide testdekking te hebben, moet er vermeden worden om tests alleen maar groot te maken met als doel zoveel mogelijk scenario's te dekken. Dit kan namelijk leiden tot verschillendenadelen, zoals:
 
@@ -203,11 +203,11 @@ Iets wat vaak voorkomt en sterk wordt afgeraden door veel programmeurs, is het s
 
 Een van de voornaamste problemen met te grote tests is de complexiteit ervan. Ze zijn vaak moeilijk te begrijpen en te onderhouden. Zowel niet-programmeurs als programmeurs die de testomgeving erven, moeten tijd besteden aan het begrijpen van de test, waar specifiek wordt getest en hoe de test is opgebouwd. Het is belangrijk dat een test snel en eenvoudig te begrijpen is. Zelfs aan de naam van de testfunctie moet men kunnen afleiden "Wat wordt hier getest?" Daarnaast zijn deze grote tests ook nog eens lastig te onderhouden. Stel dat de manier waarop gegevens worden gecreëerd en opgehaald wordt gewijzigd; in dat geval moet een groot deel van de test worden herschreven om deze nieuwe methoden te kunnen gebruiken binnen de test.
 
-### Langere Uitvoeringstijd 
+#### Langere Uitvoeringstijd 
 
 Het uitvoeren van één grote test kost aanzienlijk meer tijd dan het uitvoeren van meerdere kleinere tests. Het gebruik van meerdere kleine tests heeft ook het voordeel dat als er één test faalt, de overige tests nog steeds succesvol kunnen worden afgerond. Dit maakt het opsporen van fouten gemakkelijker voor programmeurs. Met andere woorden, het identificeren van de exacte locatie van een fout in een grote test kan tijdrovend zijn, terwijl het bij kleinere tests veel efficiënter is.
 
-### Onduidelijke Testfocus 
+#### Onduidelijke Testfocus 
 
 Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het kan verwarrend zijn of er meerdere delen worden getest, of dat dit alles voorbereiding is voor een specifiek gedeelte van de test. Om deze onduidelijkheid te voorkomen en de testresultaten beter begrijpbaar te maken, is het handiger om meerdere kleinere tests te gebruiken. Dit zorgt ervoor dat elke test een specifieke en duidelijk gedefinieerde focus heeft, waardoor het gemakkelijker wordt om de functionaliteit en het gedrag te begrijpen.
 
