@@ -169,6 +169,8 @@ De manier van testen in AL verschilt niet veel van de manier van testen in ander
 
 Mijn onderzoek heeft aangetoond dat bepaalde technieken worden geadviseerd en andere worden afgeraden, en deze beperken zich niet tot alleen AL.
 
+## Good practices
+
 ### Design patterns:
 
 Onderzoek welke methode van testdata de beste is op basis van wat er wordt getest. Elke test heeft testdata nodig, dat is duidelijk. Maar er moet goed worden gekeken naar hoe lang deze data moet blijven bestaan en welke testdata-setup design patronen (testfixture design patronen) moeten worden gebruikt. Er zijn er drie:
@@ -192,6 +194,25 @@ Wat wordt afgeraden is om te streven naar 100% code coverage. Dit is namelijk mo
 Het is van essentieel belang om ervoor te zorgen dat de testdata en scenario's die worden gebruikt in de tests overeenkomen met hoe een gebruiker de applicatie in de echte wereld zal gebruiken. Door de tests te baseren op realistische situaties en gegevens, kunt je ervoor zorgen dat de tests accuraat zijn, de werking van de applicatie weerspiegelen en potentiële problemen identificeren die gebruikers kunnen tegenkomen.
 
 Hierdoor wordt de validiteit en relevantie van je tests vergroot, en kunnen ze effectiever bijdragen aan het waarborgen van de kwaliteit en betrouwbaarheid van de applicatie. Het zorgt er ook voor dat de tests bruikbare feedback opleveren die ontwikkelaars kunnen helpen om de applicatie te verbeteren op een manier die aansluit bij de behoeften van de gebruikers.
+
+## Bad practices
+
+Iets wat vaak voorkomt en sterk wordt afgeraden door veel programmeurs, is het schrijven van te grote tests. Hoewel het belangrijk is om een uitgebreide testdekking te hebben, moet er vermeden worden om tests alleen maar groot te maken met als doel zoveel mogelijk scenario's te dekken. Dit kan namelijk leiden tot verschillendenadelen, zoals:
+
+### Complexiteit en Onderhoud
+
+Een van de voornaamste problemen met te grote tests is de complexiteit ervan. Ze zijn vaak moeilijk te begrijpen en te onderhouden. Zowel niet-programmeurs als programmeurs die de testomgeving erven, moeten tijd besteden aan het begrijpen van de test, waar specifiek wordt getest en hoe de test is opgebouwd. Het is belangrijk dat een test snel en eenvoudig te begrijpen is. Zelfs aan de naam van de testfunctie moet men kunnen afleiden "Wat wordt hier getest?" Daarnaast zijn deze grote tests ook nog eens lastig te onderhouden. Stel dat de manier waarop gegevens worden gecreëerd en opgehaald wordt gewijzigd; in dat geval moet een groot deel van de test worden herschreven om deze nieuwe methoden te kunnen gebruiken binnen de test.
+
+### Langere Uitvoeringstijd 
+
+Het uitvoeren van één grote test kost aanzienlijk meer tijd dan het uitvoeren van meerdere kleinere tests. Het gebruik van meerdere kleine tests heeft ook het voordeel dat als er één test faalt, de overige tests nog steeds succesvol kunnen worden afgerond. Dit maakt het opsporen van fouten gemakkelijker voor programmeurs. Met andere woorden, het identificeren van de exacte locatie van een fout in een grote test kan tijdrovend zijn, terwijl het bij kleinere tests veel efficiënter is.
+
+### Onduidelijke Testfocus 
+
+Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het kan verwarrend zijn of er meerdere delen worden getest, of dat dit alles voorbereiding is voor een specifiek gedeelte van de test. Om deze onduidelijkheid te voorkomen en de testresultaten beter begrijpbaar te maken, is het handiger om meerdere kleinere tests te gebruiken. Dit zorgt ervoor dat elke test een specifieke en duidelijk gedefinieerde focus heeft, waardoor het gemakkelijker wordt om de functionaliteit en het gedrag te begrijpen.
+
+In het kort, het vermijden van te grote tests is van belangrijkom de complexiteit te verminderen, de uitvoeringstijd te verkorten en de helderheid van de testfocus te verbeteren binnen de unit testing-strategie. Het streven naar kleinere, meer gerichte tests zal het testproces effectiever en efficiënter maken.
+
 
 *** 
 
