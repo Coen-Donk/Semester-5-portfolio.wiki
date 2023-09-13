@@ -163,7 +163,7 @@ Docker wordt veel gebruikt om containerized applicaties te maken en te draaien, 
 Kortom, het probleem qua testing is ontstaan uit een gebrek aan testing mogelijkheden in eerdere versies. Hier wordt aan gewerkt, maar tests die bestaan duren te lang en zijn verbonden met een database die vaak opnieuw ingericht moet worden voor de tests. Uit het literatuur onderzoek heb ik interessante onderwerpen gevonden die gebruikt kunnen worden in de stageopdracht of in de toekomst van Qwinsoft om de testomgeving te verbeteren en versnellen (Bijvoorbeeld Docker of parallelle test uitvoering). 
 ***
 
-## 2. Wat zijn de beste strategieën en technieken voor het ontwerpen en implementeren van unit tests?
+## 2. Wat zijn de beste strategieën en technieken voor het ontwerpen en implementeren van unit tests? <sup>3</sup>
 
 De manier van testen in AL verschilt niet veel van de manier van testen in andere talen. AL bevat, net als bijvoorbeeld C#, unit tests, integratietests en regressietests.
 
