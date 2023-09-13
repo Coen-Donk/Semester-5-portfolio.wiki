@@ -218,6 +218,14 @@ In het kort, het vermijden van te grote tests is van belangrijkom de complexitei
 
 ## A/B Testing
 
+***
+
+## 3. Welke strategieën en optimalisaties kunnen gebruikt worden binnen de testomgeving om het test proces te verbeteren?
+
+### Library, literature study
+
+
+
 *** 
 
 Bronnen 
