@@ -169,6 +169,8 @@ De manier van testen in AL verschilt niet veel van de manier van testen in ander
 
 Mijn onderzoek heeft aangetoond dat bepaalde technieken worden geadviseerd en andere worden afgeraden, en deze beperken zich niet tot alleen AL.
 
+## Best, good and bad practices.
+
 ### Good practices
 
 #### Design patterns:
@@ -213,6 +215,8 @@ Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het
 
 In het kort, het vermijden van te grote tests is van belangrijkom de complexiteit te verminderen, de uitvoeringstijd te verkorten en de helderheid van de testfocus te verbeteren binnen de unit testing-strategie. Het streven naar kleinere, meer gerichte tests zal het testproces effectiever en efficiënter maken.
 
+
+## A/B Testing
 
 *** 
 
