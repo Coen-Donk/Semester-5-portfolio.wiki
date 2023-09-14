@@ -175,7 +175,7 @@ Mijn onderzoek heeft aangetoond dat bepaalde technieken worden geadviseerd en an
 
 #### Design patterns:
 
-Onderzoek welke methode van testdata de beste is op basis van wat er wordt getest. Elke test heeft testdata nodig, dat is duidelijk. Maar er moet goed worden gekeken naar hoe lang deze data moet blijven bestaan en welke testdata-setup design patronen (testfixture design patronen) moeten worden gebruikt. Er zijn er drie:
+Onderzoek welke methode van testdata de beste is op basis van wat er wordt getest. Elke test heeft testdata nodig, dat is duidelijk. Maar er moet goed worden gekeken naar hoe lang deze data moet blijven bestaan en welke testdata design patterns (testfixture design patterns) moeten worden gebruikt. Er zijn er drie:
 
 Prebuilt fixture: Dit betekent dat de data altijd beschikbaar is en waarschijnlijk in een database staat. Dit is snel, maar als er om welke reden dan ook wijzigingen in de database worden aangebracht, bestaat het risico dat tests worden beïnvloed of zelfs worden beschadigd.
 
