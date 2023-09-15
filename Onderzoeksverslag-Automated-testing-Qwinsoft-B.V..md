@@ -211,7 +211,7 @@ Het uitvoeren van één grote test kost aanzienlijk meer tijd dan het uitvoeren 
 
 #### Onduidelijke Testfocus 
 
-Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het kan verwarrend zijn of er meerdere delen worden getest, of dat dit alles voorbereiding is voor een specifiek gedeelte van de test. Om deze onduidelijkheid te voorkomen en de testresultaten beter begrijpbaar te maken, is het handiger om meerdere kleinere tests te gebruiken. Dit zorgt ervoor dat elke test een specifieke en duidelijk gedefinieerde focus heeft, waardoor het gemakkelijker wordt om de functionaliteit en het gedrag te begrijpen.
+Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het kan verwarrend zijn of er meerdere delen worden getest, of dat dit alles voorbereiding is voor een specifiek gedeelte van de test. Om deze onduidelijkheid te voorkomen en de testresultaten duidelijker te maken, is het handiger om meerdere kleinere tests te gebruiken. Dit zorgt ervoor dat elke test een specifieke en duidelijk gedefinieerde focus heeft, waardoor het gemakkelijker wordt om de functionaliteit en het gedrag te begrijpen.
 
 In het kort, het vermijden van te grote tests is van belangrijkom de complexiteit te verminderen, de uitvoeringstijd te verkorten en de helderheid van de testfocus te verbeteren binnen de unit testing-strategie. Het streven naar kleinere, meer gerichte tests zal het testproces effectiever en efficiënter maken.
 
@@ -228,12 +228,27 @@ Om deze onderzoeksvraag te beantwoorden, heb ik eerst gekeken naar de reeds best
 
 ### Interview
 
-Tijdens het bekijken van de code merkte ik ook op dat er weinig asserties worden gebruikt, vooral bij de integratietests. Er zijn grote testmethoden geschreven, maar het bleef onduidelijk wat er eigenlijk werd getest. Om hier meer duidelijkheid over te krijgen, heb ik Bart (de bedrijfsmentor) gevraagd: "Wat wordt er eigenlijk getest?" Hieruit bleek dat er alleen wordt gecontroleerd of er geen fouten optreden in de vorm van een error. Er wordt dus niet echt getest met behulp van asserties; met andere woorden, er wordt eigenlijk niets getest. Daarnaast is het ook lastig om de code goed te modulariseren omdat er geen duidelijke modulariteit aanwezig is.
+Tijdens het bekijken van de code merkte ik ook op dat er weinig asserties worden gebruikt bij de integratietests. Er zijn grote testmethoden geschreven, maar het bleef onduidelijk wat er eigenlijk werd getest. Om hier meer duidelijkheid over te krijgen, heb ik Bart (de bedrijfsmentor) gevraagd: "Wat wordt er eigenlijk getest?" Hieruit bleek dat er alleen wordt gecontroleerd of er geen fouten optreden in de vorm van een error. Er wordt dus niet echt getest met behulp van asserties; met andere woorden, er wordt eigenlijk niets getest. Daarnaast is het ook lastig om de code goed te modulariseren omdat er geen duidelijke modulariteit aanwezig is.
 
 Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit. Dit betekent dat de code niet afhankelijk moet zijn van andere code, tenzij dit absoluut noodzakelijk is. Zelfs in dergelijke gevallen moet er zorgvuldig worden nagedacht over hoe dit is opgezet. Bovendien moet er meer aandacht worden besteed aan wat er precies wordt getest. Welke aspecten worden aangepast tijdens de test? Wordt er gecontroleerd of deze wijzigingen correct worden doorgevoerd? Wordt er gekeken naar mogelijke informatie die tijdens de test verloren gaat? Er moet ook worden voorkomen dat dezelfde code meerdere keren wordt getest. Als een functie zowel in testA als in testB wordt aangeroepen, moet er worden overwogen waarom dit het geval is.
 
 
 *** 
+
+## 4. Hoe kan kan mock-data en/of kunstmatig gegenereerde gegevens het best geïntegreerd worden in de testomgeving 
+zonder functionele data in gevaar te brengen?
+
+### Interview
+
+Jullie zeggen dat er voor de flocks al een mock data generator bestaat. Waar staat deze precies? En hoezo kan een vergelijkbare manier niet gebruikt worden bij andere data gebruikt worden?
+
+Hoe gebeurt het nu? Ik weet dat een database wordt gebruikt die van een oudere klant is. maar wordt er gebruik gemaakt van een table die al gevuldt is met data?
+
+Wat bedoel je met een mock data generator? Is dit iets wat een bestaande tabel vult met random informatie die gebruikt wordt met het testen? 
+
+ 
+
+***
 
 Bronnen 
 
