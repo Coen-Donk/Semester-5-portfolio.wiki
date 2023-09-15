@@ -218,12 +218,19 @@ In het kort, het vermijden van te grote tests is van belangrijkom de complexitei
 
 ## A/B Testing
 
+
+
 ***
 
 ## 3. Welke strategieën en optimalisaties kunnen gebruikt worden binnen de testomgeving om het test proces te verbeteren?
 
-### Library, literature study
+Om deze onderzoeksvraag te beantwoorden, heb ik eerst gekeken naar de reeds bestaande tests binnen OVO-vision. Hierbij viel het me op dat alle tabellen rechtstreeks worden aangeroepen vanuit de tests. In een eerder project heb ik gebruikgemaakt van dependency injection om een losse koppeling te creëren. Ik heb dit nader onderzocht door online te zoeken naar de mogelijkheid om parameters door te geven aan codeunits. Het bleek echter niet mogelijk te zijn, waardoor deze aanpak niet kon worden gebruikt. Bovendien stuitte ik op het feit dat de records statisch zijn; ze moeten direct weten welk record ze moeten gebruiken. Het is dus niet mogelijk om een recordtype aan te maken zonder meteen aan te geven welk specifiek record moet worden gebruikt. Dit maakt het zeer uitdagend om een dynamisch record te creëren.
 
+### Interview
+
+Tijdens het bekijken van de code merkte ik ook op dat er weinig asserties worden gebruikt, vooral bij de integratietests. Er zijn grote testmethoden geschreven, maar het bleef onduidelijk wat er eigenlijk werd getest. Om hier meer duidelijkheid over te krijgen, heb ik Bart (de bedrijfsmentor) gevraagd: "Wat wordt er eigenlijk getest?" Hieruit bleek dat er alleen wordt gecontroleerd of er geen fouten optreden in de vorm van een error. Er wordt dus niet echt getest met behulp van asserties; met andere woorden, er wordt eigenlijk niets getest. Daarnaast is het ook lastig om de code goed te modulariseren omdat er geen duidelijke modulariteit aanwezig is.
+
+Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit. Dit betekent dat de code niet afhankelijk moet zijn van andere code, tenzij dit absoluut noodzakelijk is. Zelfs in dergelijke gevallen moet er zorgvuldig worden nagedacht over hoe dit is opgezet. Bovendien moet er meer aandacht worden besteed aan wat er precies wordt getest. Welke aspecten worden aangepast tijdens de test? Wordt er gecontroleerd of deze wijzigingen correct worden doorgevoerd? Wordt er gekeken naar mogelijke informatie die tijdens de test verloren gaat? Er moet ook worden voorkomen dat dezelfde code meerdere keren wordt getest. Als een functie zowel in testA als in testB wordt aangeroepen, moet er worden overwogen waarom dit het geval is.
 
 
 *** 
