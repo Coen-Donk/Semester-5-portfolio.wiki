@@ -235,8 +235,7 @@ Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit
 
 *** 
 
-## 4. Hoe kan kan mock-data en/of kunstmatig gegenereerde gegevens het best geïntegreerd worden in de testomgeving 
-zonder functionele data in gevaar te brengen?
+## 4. Hoe kan kan mock-data en/of kunstmatig gegenereerde gegevens het best geïntegreerd worden in de testomgeving zonder functionele data in gevaar te brengen?
 
 ### Interview
 
