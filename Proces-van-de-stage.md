@@ -26,9 +26,15 @@ Nadat ik mijn project proposal had ingeleverd ben ik direct doorgegaan met mijn 
 
 Ik heb hiervoor een interview uitgevoerd om deelvraag 1 te beantwoorden, dit is te vinden [hier](https://github.com/Coen-Donk/Semester-5-portfolio/wiki/Onderzoeksverslag-Automated-testing-Qwinsoft-B.V.#1-wat-zijn-de-huidige-problemen-en-bottlenecks-binnen-de-bestaande-testomgeving-die-opgelost-moeten-worden-om-effici%C3%ABntie-te-verbeteren-en-aanpassingen-in-de-software-grondiger-te-testen).
 
-
 Na deelvraag 1 te hebben beantwoord, ben ik direct doorgegaan met deelvraag 2 beantwoorden. Het eerste gedeelte van Best, good and bad practices was niet heel lastig aangezien ik van mijn bedrijf 's mentor een boek had gekregen specifiek over automated testing in Business Central. Ik heb daar al feel good en bad practices uit kunnen leren. Ik liep wel vast op het gedeelte van A/B testing daarentegen. Dit kwam grotendeels omdat ik niet zo goed wist wat ik wou testen. Ik had een plan waar ik mee door ben gegaan, maar merkte al snel op dat mijn samples om te testen gewoon te klein zijn om mee te werken. Ik besloot daarom om te vragen of ik in de test omgeving van OVO-vision mocht kijken/werken om zo een betere A/B omgeving op te zetten. 
 
 Nadat ik toegang kreeg tot de omgeving begon ik onderzoek te doen in de bestaande tests die er geschreven waren. Ik had moeite met begrijpen wat er precies getest werd en vroeg Bart om hulp. Bart heeft mij uiteindelijk uit dat sommige tests inderdaad niks testen. Ze liepen alleen door het proces heen om te testen of er geen error tegenkwam. Sommige onderdelen werden zelfs dubbel getest. De tests die ik had bekeken waren integration tests, en unit tests waren er niet echt. Een start was opgezet in een ander project maar daadwerkelijke unit tests waren er nog niet. 
 
 Ik heb deze informatie in mijn onderzoek opgeschreven en adviezen geconcludeerd in mijn onderzoek. Die kan gevonden worden in mijn onderzoeksverslag die hierboven al benoemt is. Ik merkte dat ik wat problemen had met deelvraag 4 te beantwoorden, en stapte daarom naar Dennis om wat meer informatie te vragen over hoe de mock-data nu gebruikt wordt en wat er uiteindelijk gevraagd wordt. 
+
+
+***
+
+### Programmeren tussen onderzoek
+
+Om het programma wat beter te kennen, en zodat ik niet alleen maar met verslagen bezig ben, ga ik alvast een start maken in de data generator die gevraagd wordt door het bedrijf. Hiervoor heb ik aan dennis extra duidelijkheid gevraagd over wat ik precies moet maken. 
