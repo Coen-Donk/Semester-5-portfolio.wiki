@@ -18,7 +18,7 @@ Het database gedeelte was mij nog onduidelijk, en dus heb ik hier ook vragen ove
 
 Nadat ik deze scope had verduidelijkt, heb ik de rest van mijn project plan afgerond en ingeleverd bij de docent voor feedback. 
 
-### Onderzoek
+# Onderzoek
 
 ## Deelvragen
 
