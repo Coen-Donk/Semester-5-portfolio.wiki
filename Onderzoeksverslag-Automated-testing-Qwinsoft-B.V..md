@@ -239,11 +239,7 @@ Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit
 
 ### Interview
 
-Jullie zeggen dat er voor de flocks al een mock data generator bestaat. Waar staat deze precies? En hoezo kan een vergelijkbare manier niet gebruikt worden bij andere data gebruikt worden?
-
-Hoe gebeurt het nu? Ik weet dat een database wordt gebruikt die van een oudere klant is. maar wordt er gebruik gemaakt van een table die al gevuldt is met data?
-
-Wat bedoel je met een mock data generator? Is dit iets wat een bestaande tabel vult met random informatie die gebruikt wordt met het testen? 
+Om deze deelvraag te beantwoorden heb ik aan de PO gevraagd of er een mock-data generator al bestaat en hoe deze geïmplementeerd is. Het bleek dat er wel een basis is van een flock data generator omdat deze anders niet getest kan worden, maar daarnaast is er nog niks. Ik ben daarom van plan om zelf al een begin te maken van een mock-data generator om te kijken hoe deze het beste geïmplementeerd kan worden. Ik verwacht dat deze het beste ontworpen kan worden door de mock-data in de bestaande records op te slaan, tests er op uit te voeren, en daarna weer te verwijderen. Door gebruik te maken van een hard coded ID, is het gemakkelijk om de originele test data terug te vinden en te verwijderen zodat het niet in de development of production omgeving achterblijft. 
 
  
 
