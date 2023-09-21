@@ -239,9 +239,13 @@ Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit
 
 ### Interview
 
-Om deze deelvraag te beantwoorden heb ik aan de PO gevraagd of er een mock-data generator al bestaat en hoe deze geïmplementeerd is. Het bleek dat er wel een basis is van een flock data generator omdat deze anders niet getest kan worden, maar daarnaast is er nog niks. Ik ben daarom van plan om zelf al een begin te maken van een mock-data generator om te kijken hoe deze het beste geïmplementeerd kan worden. Ik verwacht dat deze het beste ontworpen kan worden door de mock-data in de bestaande records op te slaan, tests er op uit te voeren, en daarna weer te verwijderen. Door gebruik te maken van een hard coded ID, is het gemakkelijk om de originele test data terug te vinden en te verwijderen zodat het niet in de development of production omgeving achterblijft. 
+Om deze deelvraag te beantwoorden heb ik aan de PO gevraagd of er een mock-data generator al bestaat en hoe deze geïmplementeerd is. Het bleek dat er wel een basis is van een flock data generator omdat deze anders niet getest kan worden, maar daarnaast is er nog niks. Ik ben daarom van plan om zelf al een begin te maken van een mock-data generator om te kijken hoe deze het beste geïmplementeerd kan worden. Ik verwacht dat deze het beste ontworpen kan worden door de mock-data in de bestaande records op te slaan, tests er op uit te voeren, en daarna weer te verwijderen. Door gebruik te maken van een hard coded ID, is het gemakkelijk om de originele test data terug te vinden en te verwijderen zodat het niet in de development of production omgeving achterblijft. Door het ID zo uniek te maken dat het apart is van hoe een ID er normaal uit te zien, is het ook gemakkelijk te differentiëren van andere items.
 
- 
+Na dit toe gepast te hebben binnen de applicatie klopte het dat het mogelijk is om een data generator te ontwerpen en integreren die de data opslaat in bestaande records. Ik heb de data generator op zo'n manier ontworpen dat het ook mogelijk is om handmatig data toe te voegen in plaats van automatisch te genereren.
+
+***
+
+
 
 ***
 
