@@ -246,7 +246,7 @@ Na dit toe gepast te hebben binnen de applicatie klopte het dat het mogelijk is 
 ***
 
 ## 5. Hoe kan de effectiviteit en efficiëntie van unit tests gemeten worden en welke maatstaven kunnen gebruikt worden om de 
-impact van de verbeteringen van de testomgeving te beoordelen?
+impact van de verbeteringen van de testomgeving te beoordelen? 
 
 Een bekende manier om de effectiviteit van unit tests te meten is code coverage. Echter, code coverage is niet altijd de beste maatstaf om te gebruiken. Stel je hebt een grote applicatie, is het dan nog haalbaar om te streven naar een hoge code coverage? Zo niet, hoe kun je dan nog steeds de effectiviteit van je unit tests meten?
 
@@ -256,17 +256,17 @@ Er zijn andere opties om te beoordelen of je unit tests effectief en efficiënt 
 
 Voor effectiviteit is het een optie om te kijken naar nieuwe bugs. Als er een nieuwe bug uit je tests naar voren komt, betekent dit dat deze bug mogelijk nog een keer kan optreden. Dit kun je voorkomen door een test te schrijven die specifiek controleert of deze bug nog steeds voorkomt, en als dat het geval is, dan moet de test mislukken. Nadat je dit hebt gedaan, kun je de bug repareren. Dus je moet eigenlijk twee dingen oplossen: je moet ervoor zorgen dat je de bug kunt detecteren en dat de bug niet meer bestaat.
 
-Er bestaat een methode die specifiek bugs creëert om te testen of de tests deze bugs kunnen opsporen. Deze vorm van testen staat bekend als mutation testing. Bij mutation testing wordt bij elke uitvoering een mutatie, een wijziging in de code, toegepast, en vervolgens worden de tests uitgevoerd. Op deze manier kun je het beste achterhalen of je tests alles opmerken. Een probleem in de AL-omgeving is echter, voor zover ik weet, dat het niet mogelijk is om mutation testing toe te passen, en de vraag is of de inspanning die hiervoor nodig is, opweegt tegen wat de tests opleveren.
+Er bestaat een methode die specifiek bugs creëert om te testen of de tests deze bugs kunnen opsporen. Deze vorm van testen staat bekend als mutation testing. Bij mutation testing wordt bij elke uitvoering een mutatie, een wijziging in de code, toegepast, en vervolgens worden de tests uitgevoerd. Op deze manier kun je het beste achterhalen of je tests alles opmerken. Een probleem in de AL-omgeving is echter, voor zover ik weet, dat het niet mogelijk is om mutation testing toe te passen, en de vraag is of de inspanning die hiervoor nodig is, opweegt tegen wat de tests opleveren. [<sup>5</sup>](https://medium.com/mathematicallygifted/my-view-on-measuring-unit-testing-effectiveness-cf2d3db7d481) [<sup>6</sup>](https://en.wikipedia.org/wiki/Mutation_testing) 
 
-Een andere optie is het gebruik van de test case effectiveness metric. Dit is geen directe aanpassing aan de tests of een andere manier van test schrijven, maar het berekent hoeveel procent van de bugs die je in je project tegenkomt ook daadwerkelijk zijn gedetecteerd.
+Een andere optie is het gebruik van de test case effectiveness metric. Dit is geen directe aanpassing aan de tests of een andere manier van test schrijven, maar het berekent hoeveel procent van de bugs die je in je project tegenkomt ook daadwerkelijk zijn gedetecteerd. 
 
-Dit bereken je door: Bugs gevonden / (bugs gevonden + bugs niet gevonden) * 100%. Hierbij is 100% perfect en 0% zeer slecht. Op deze manier krijg je een beter inzicht in hoe effectief je testomgeving is.
+Dit bereken je door: Bugs gevonden / (bugs gevonden + bugs niet gevonden) * 100%. Hierbij is 100% perfect en 0% zeer slecht. Op deze manier krijg je een beter inzicht in hoe effectief je testomgeving is. [<sup>7</sup>](https://testsigma.com/blog/test-efficiency/) 
 
 #### Efficiëntie meten in de code.
 
 Voor efficiëntie is het vrij eenvoudig. Meet hoe lang je tests duren. Je kunt de volgende formule gebruiken om te helpen:
 
-Testefficiëntie (in procenten) = aantal tests / totale tijd * 100%. Hierbij staat 100% voor zeer efficiënt en 0% voor zeer traag. Natuurlijk kan dit variëren van test tot test, of een test al dan niet efficiënt is. Maar als de score laag is en er zijn veel tests, rijst de vraag of al deze tests daadwerkelijk samen moeten worden uitgevoerd. Stel dat je een lage score hebt en een paar tests die lang duren, dan is het de vraag of die tests kunnen worden opgesplitst of elders efficiënter kunnen worden uitgevoerd (bijvoorbeeld door middel van parallel testen).
+Testefficiëntie (in procenten) = aantal tests / totale tijd * 100%. Hierbij staat 100% voor zeer efficiënt en 0% voor zeer traag. Natuurlijk kan dit variëren van test tot test, of een test al dan niet efficiënt is. Maar als de score laag is en er zijn veel tests, rijst de vraag of al deze tests daadwerkelijk samen moeten worden uitgevoerd. Stel dat je een lage score hebt en een paar tests die lang duren, dan is het de vraag of die tests kunnen worden opgesplitst of elders efficiënter kunnen worden uitgevoerd (bijvoorbeeld door middel van parallel testen).[<sup>8</sup>](https://www.softwaretestinghelp.com/efficiency-testing/) 
 
 #### Conclusie
 
@@ -276,10 +276,18 @@ Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over e
 
 Bronnen 
 
-[1] 7 Augustus, 2023, Parallel Testing, Geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
+[1] 7 Augustus, 2023, Parallel Testing, geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
 
-[2] Wesley Chai, Februari 2021, Cloud Testing, Geraadpleegd op 11/09/2023 van https://www.techtarget.com/searchstorage/definition/cloud-testing
+[2] Wesley Chai, Februari 2021, Cloud Testing, geraadpleegd op 11/09/2023 van https://www.techtarget.com/searchstorage/definition/cloud-testing
 
-[3] Van Vugt, Luc, Automated Testing in Microsoft Dynamics 365 Business Central, Packt, 10 December 2021
+[3] Van Vugt, Luc, Automated Testing in Microsoft Dynamics 365 Business Central, Packt, 10 December 2021, geraadpleegd op 11/09/2023
 
 [4] https://docs.docker.com/get-started/overview/
+
+[5] Ajay, Aug 23, 2019, Measuring Unit Testing Effectiveness, geraadpleegd pleegt op 22/09/2023 https://medium.com/mathematicallygifted/my-view-on-measuring-unit-testing-effectiveness-cf2d3db7d481
+
+[6] Unknown, Unknown, Mutation Testing, geraadpleegd op 22/09/2023 van https://en.wikipedia.org/wiki/Mutation_testing
+
+[7] Yamini Priya, June 15, 2023, Test Efficiency, geraadpleegd op 22/09/2023 van https://testsigma.com/blog/test-efficiency/
+
+[8] Unknown, June 30, 2023, Efficiency Testing, geraadpleegd op 22/09/2023 van https://www.softwaretestinghelp.com/efficiency-testing/
