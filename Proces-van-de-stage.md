@@ -43,4 +43,4 @@ Nadit afgemaakt te hebben kreeg ik al wat feedback van Dennis. Ik moet consequen
 
 Als laatste moet ik meer gebruik maken van de "Random" library. Ik had eerst nog wel code ge hardcoded (bv code = 'A1') in de generator terwijl het mogelijk is om dat te genereren. Dit is meer een kwestie van de libraries beter kennen en onderzoeken. 
 
-Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tests en het werkte wel. hij gaat nu onderzoeken hoeveel verschil dit maakt vergeleken met de oude opzet. 
+Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tests en het werkte wel. hij heeft onderzoek gedaan of de toevoeging van de generator ook echt impact heeft op de snelheid van de tests in z'n geheel
