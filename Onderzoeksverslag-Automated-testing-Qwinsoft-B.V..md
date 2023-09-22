@@ -245,7 +245,32 @@ Na dit toe gepast te hebben binnen de applicatie klopte het dat het mogelijk is 
 
 ***
 
+## 5. Hoe kan de effectiviteit en efficiëntie van unit tests gemeten worden en welke maatstaven kunnen gebruikt worden om de 
+impact van de verbeteringen van de testomgeving te beoordelen?
 
+Een bekende manier om de effectiviteit van unit tests te meten is code coverage. Echter, code coverage is niet altijd de beste maatstaf om te gebruiken. Stel je hebt een grote applicatie, is het dan nog haalbaar om te streven naar een hoge code coverage? Zo niet, hoe kun je dan nog steeds de effectiviteit van je unit tests meten?
+
+Er zijn andere opties om te beoordelen of je unit tests effectief en efficiënt zijn.
+
+#### Effectiviteit
+
+Voor effectiviteit is het een optie om te kijken naar nieuwe bugs. Als er een nieuwe bug uit je tests naar voren komt, betekent dit dat deze bug mogelijk nog een keer kan optreden. Dit kun je voorkomen door een test te schrijven die specifiek controleert of deze bug nog steeds voorkomt, en als dat het geval is, dan moet de test mislukken. Nadat je dit hebt gedaan, kun je de bug repareren. Dus je moet eigenlijk twee dingen oplossen: je moet ervoor zorgen dat je de bug kunt detecteren en dat de bug niet meer bestaat.
+
+Er bestaat een methode die specifiek bugs creëert om te testen of de tests deze bugs kunnen opsporen. Deze vorm van testen staat bekend als mutation testing. Bij mutation testing wordt bij elke uitvoering een mutatie, een wijziging in de code, toegepast, en vervolgens worden de tests uitgevoerd. Op deze manier kun je het beste achterhalen of je tests alles opmerken. Een probleem in de AL-omgeving is echter, voor zover ik weet, dat het niet mogelijk is om mutation testing toe te passen, en de vraag is of de inspanning die hiervoor nodig is, opweegt tegen wat de tests opleveren.
+
+Een andere optie is het gebruik van de test case effectiveness metric. Dit is geen directe aanpassing aan de tests of een andere manier van test schrijven, maar het berekent hoeveel procent van de bugs die je in je project tegenkomt ook daadwerkelijk zijn gedetecteerd.
+
+Dit bereken je door: Bugs gevonden / (bugs gevonden + bugs niet gevonden) * 100%. Hierbij is 100% perfect en 0% zeer slecht. Op deze manier krijg je een beter inzicht in hoe effectief je testomgeving is.
+
+#### Efficiëntie meten in de code.
+
+Voor efficiëntie is het vrij eenvoudig. Meet hoe lang je tests duren. Je kunt de volgende formule gebruiken om te helpen:
+
+Testefficiëntie (in procenten) = aantal tests / totale tijd * 100%. Hierbij staat 100% voor zeer efficiënt en 0% voor zeer traag. Natuurlijk kan dit variëren van test tot test, of een test al dan niet efficiënt is. Maar als de score laag is en er zijn veel tests, rijst de vraag of al deze tests daadwerkelijk samen moeten worden uitgevoerd. Stel dat je een lage score hebt en een paar tests die lang duren, dan is het de vraag of die tests kunnen worden opgesplitst of elders efficiënter kunnen worden uitgevoerd (bijvoorbeeld door middel van parallel testen).
+
+#### Conclusie
+
+Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over efficiëntie en effectiviteit. In beide gevallen moet kritisch worden gekeken naar de tests als de score laag is. En als de score laag is, is het de vraag wat er kan worden aangepast aan de tests om een hogere score te behalen. Wat betreft effectiviteit zijn er zeker opties om het effectiever te maken, maar het is opnieuw de vraag of dit de moeite waard is.
 
 ***
 
