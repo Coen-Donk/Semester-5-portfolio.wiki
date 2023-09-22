@@ -38,3 +38,9 @@ Ik heb deze informatie in mijn onderzoek opgeschreven en adviezen geconcludeerd 
 ### Programmeren tussen onderzoek
 
 Om het programma beter te begrijepn, en zodat ik niet alleen maar met verslagen bezig ben, ga ik alvast een start maken in de data generator die gevraagd wordt door het bedrijf. Hiervoor heb ik aan dennis extra duidelijkheid gevraagd over wat ik precies moet maken. extra informatie staat [hier](https://github.com/Coen-Donk/Semester-5-portfolio/wiki/Onderzoeksverslag-Automated-testing-Qwinsoft-B.V.#interview-2). maar in het kort heb ik een strain generator aangemaakt, die ook alle benodigde informatie voor een strain aanmaakt bijvoorbeeld animal item en food item. 
+
+Nadit afgemaakt te hebben kreeg ik al wat feedback van Dennis. Ik moet consequenter zijn in mijn code. bij dezelfde variable schrijf ik het soms wel met hoofdletter en soms niet, ik moet proberen om dat consequent te houden en dus alleen hoofdletter (als dat nodig is, er zijn uitzonderingen). Daarnaast moet ik oppassen met de grote van code of text die ik gebruik. Ik kan niet zo maar text[20] gebruiken, ik moet controleren of dit ook de gewenste grote is en zo nodig aanpassen als dat het niet is. 
+
+Als laatste moet ik meer gebruik maken van de "Random" library. Ik had eerst nog wel code ge hardcoded (bv code = 'A1') in de generator terwijl het mogelijk is om dat te genereren. Dit is meer een kwestie van de libraries beter kennen en onderzoeken. 
+
+Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tests en het werkte wel. hij gaat nu onderzoeken hoeveel verschil dit maakt vergeleken met de oude opzet. 
