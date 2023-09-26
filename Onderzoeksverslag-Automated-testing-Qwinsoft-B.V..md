@@ -282,9 +282,20 @@ Het is daarom een betere aanpak om een gegevensgenerator te ontwikkelen. Deze ge
 Samengevat is het niet mogelijk om dependency injection te gebruiken binnen Business Central omdat de omgeving het simpelweg niet toe laat. Het is daarom handiger om gebruik te maken van een gegevensgenerator zodat er gemakkelijk gegevens gegenereerd worden volgens een structuur die niet van te voren is bepaald en kunnen dankzij test isolation reeds aangepaste gegevens automatisch terug gezet worden om functionele data veilig te houden. 
 
 
+
 ***
 
 ## Conclusie
+
+Om een goede conclusie te vormen van het onderzoek zal ik hieronder mijn vragen opnieuw beantwoorden
+
+1. Testen duren te lang, databases moeten vaker aangepast worden, er zijn weinig tot geen unit tests en code is sterk verweven. Er zijn opties om testen te verbeteren. Waaronder: Parallel testing, Docker en gegevensgeneratoren
+
+2. 
+Overweeg welke vorm van testfixture design pattern het beste gebruikt kan worden per test. Wanneer genereren en wanner hard coderen?
+Vertaal een wens naar een test. Schrijf per test de [FEATURE] Die getest wordt, welk [SCENARIO] er is, welke informatie nodig is [GIVEN], [WHEN] het gebeurt en wat er gebeurt [THEN]. Hou tests duidelijk en niet over complex. Dat alle tests samen in een bestand kunnen betekent niet dat ze ook samen moeten.
+
+3. 
 
 
 
