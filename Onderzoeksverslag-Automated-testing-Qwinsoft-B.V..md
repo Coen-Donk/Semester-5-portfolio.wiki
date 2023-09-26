@@ -4,8 +4,7 @@ Qwinsoft B.V. is een ICT bedrijf dat een ERP module voor Business Central heeft 
 ontworpen om Business Central beter te kunnen gebruiken in de ei- en pluimvee industrie. OVO-vision zorgt er ook voor dat 
 processen binnen deze industrie gemakkelijker uitbreid baar en te onderhouden zijn. Qwinsoft maakt gebruik van test-driven 
 development om ervoor te zorgen dat hun product een goede kwaliteit heeft. Echter, op dit moment bestaan er maar een paar 
-integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die vroeger bij een klant werd gebruikt. Sindsdien 
-wordt de database gebruikt als test-data maar deze database bevat veel data die verouderd is. Het voltooien van de integratietests
+integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die vroeger bij een klant werd gebruikt. Sindsdien wordt de database gebruikt als testdata, maar deze database bevat veel verouderde gegevens. Het voltooien van de integratietests
 neemt veel tijd in beslag en omdat het zo lang duurt is het niet mogelijk om al deze tests meer dan één keer op een dag te laten 
 draaien. 
 
