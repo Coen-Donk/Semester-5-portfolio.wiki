@@ -6,9 +6,13 @@ Generate Strain.Codeunit.al
 (Generate Strain is gedeeltelijk verbeterd door Dennis na de eerste pull request. De rode lijn is hetzelfde gebleven, maar lines worden anders gegenereerd)
 
 Generate Routing Link.Codeunit.al
+
 Generate Item.Codeunit.al
+
 Generate Gen. Prod. Posting Group.Codeunit.al
+
 Generate Est. Grade Out.Codeunit.al
+
 
 ### apart
 Onderzoeksrapport
