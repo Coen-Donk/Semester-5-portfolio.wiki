@@ -8,7 +8,7 @@ integratietests. Deze tests maken gebruik van een reeds ontwikkelde database die
 neemt veel tijd in beslag en omdat het zo lang duurt is het niet mogelijk om al deze tests meer dan één keer op een dag te laten 
 draaien. 
 
-Het is mijn taak om deze problemen bij Qwinsoft op te lossen. Maar om dat te doen ben ik eerst van plan een onderzoek uit te voeren. De hoofdvraag van dit onderzoek is "Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
+Het is mijn taak om deze problemen bij Qwinsoft op te lossen, maar om dat te doen, ben ik eerst van plan een onderzoek uit te voeren. De hoofdvraag van dit onderzoek is "Op welke manier kan de bestaande testomgeving binnen Qwinsoft worden geoptimaliseerd om te voldoen aan de door Qwinsoft 
 gestelde standaarden en efficiëntie te verbeteren?". Ik verwacht op deze manier een duidelijker beeld te krijgen van wat er gedaan moet worden voordat ik begin aan het praktijk gedeelte. 
 ***
 
