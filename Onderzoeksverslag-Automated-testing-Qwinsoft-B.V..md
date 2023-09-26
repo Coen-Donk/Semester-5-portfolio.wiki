@@ -274,6 +274,9 @@ Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over e
 
 ***
 
+## 6. Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig 
+gegenereerde gegevens?
+
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
