@@ -262,6 +262,7 @@ Er bestaat een methode die specifiek bugs creëert om te testen of de tests deze
 Een andere optie is het gebruik van de test case effectiveness metric. Dit is geen directe aanpassing aan de tests of een andere manier van test schrijven, maar het berekent hoeveel procent van de bugs die je in je project tegenkomt ook daadwerkelijk zijn gedetecteerd. 
 
 Dit bereken je door: Bugs gevonden / (bugs gevonden + bugs niet gevonden) * 100%. Hierbij is 100% perfect en 0% zeer slecht. Op deze manier krijg je een beter inzicht in hoe effectief je testomgeving is. [<sup>7</sup>](https://testsigma.com/blog/test-efficiency/) 
+Gevonden bugs zijn bugs die automatisch door het systeem zijn gevonden. Bugs niet gevonden zijn bugs die niet gevonden zijn door het systeem en dus handmatig zijn gevonden of gevonden zijn in de productie versie. 
 
 #### Efficiëntie meten in de code.
 
