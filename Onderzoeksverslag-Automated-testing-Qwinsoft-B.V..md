@@ -215,10 +215,6 @@ Uit grote tests is niet altijd direct duidelijk wat er precies wordt getest. Het
 In het kort, het vermijden van te grote tests is van belangrijkom de complexiteit te verminderen, de uitvoeringstijd te verkorten en de helderheid van de testfocus te verbeteren binnen de unit testing-strategie. Het streven naar kleinere, meer gerichte tests zal het testproces effectiever en efficiënter maken.
 
 
-## A/B Testing
-
-
-
 ***
 
 ## 3. Welke strategieën en optimalisaties kunnen gebruikt worden binnen de testomgeving om het test proces te verbeteren?
