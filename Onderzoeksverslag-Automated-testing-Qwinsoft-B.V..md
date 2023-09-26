@@ -278,6 +278,16 @@ Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over e
 
 ## 6. Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig gegenereerde gegevens?
 
+In veel ontwikkelomgevingen wordt gebruik gemaakt van mock-data om de input van klantinteracties na te bootsen. Dit houdt in dat nepgegevens worden gecreëerd die de interactie van een klant met de toepassing nabootsen. Dependency injection wordt veel gebruikt om ervoor te zorgen dat de testomgeving een 'nep' database gebruikt, terwijl de productieomgeving de echte database gebruikt. Dit is niet mogelijk te gebruiken binnen Business Central omdat het gelimiteerd is.
+
+Het is daarom een betere aanpak om een gegevensgenerator te ontwikkelen. Deze generator kan automatisch en realistische testgegevens genereren en deze rechtstreeks aan de database toevoegen. Dit stelt ontwikkelaars in staat om klantinteracties nauwkeurig na te bootsen zonder de beperkingen van mock-data, hoeft de test omgeving niet gebruik te maken van een specifieke omgeving, en kunnen eventuele wijzigingen die tijdens de tests worden aangebracht eenvoudig worden teruggedraaid, zodat de functionele gegevens van de toepassing niet in gevaar komen.
+
+### Conclusie
+Samengevat is het niet mogelijk om dependency injection te gebruiken binnen Business Central omdat de omgeving het simpelweg niet toe laat. Het is daarom handiger om gebruik te maken van een gegevensgenerator zodat er gemakkelijk gegevens gegenereerd worden volgens een structuur die niet van te voren is bepaald en kunnen dankzij test isolation reeds aangepaste gegevens automatisch terug gezet worden om functionele data veilig te houden. 
+
+
+***
+
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
