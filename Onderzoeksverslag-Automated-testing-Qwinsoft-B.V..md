@@ -276,8 +276,7 @@ Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over e
 
 ***
 
-## 6. Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig 
-gegenereerde gegevens?
+## 6. Hoe kunnen unit tests effectief (klant)interacties simuleren met het gebruik van mock-data en/of kunstmatig gegenereerde gegevens?
 
 Bronnen 
 
