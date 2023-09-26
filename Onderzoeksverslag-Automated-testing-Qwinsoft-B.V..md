@@ -288,6 +288,10 @@ Samengevat is het niet mogelijk om dependency injection te gebruiken binnen Busi
 
 ***
 
+## Conclusie
+
+
+
 Bronnen 
 
 [1] 7 Augustus, 2023, Parallel Testing, geraadpleegd op 11/09/2023 van https://support.smartbear.com/testcomplete/docs/testing-approaches/parallel-testing.html#:~:text=Parallel%20testing%20is%20testing%20multiple,or%20features%20of%20an%20application.
