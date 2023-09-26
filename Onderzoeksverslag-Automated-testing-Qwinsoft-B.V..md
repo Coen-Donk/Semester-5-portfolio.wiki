@@ -292,15 +292,12 @@ Om een goede conclusie te vormen van het onderzoek zal ik hieronder mijn vragen 
 
 1. Testen duren te lang, databases moeten vaker aangepast worden, er zijn weinig tot geen unit tests en code is sterk verweven. Er zijn opties om testen te verbeteren. Waaronder: Parallel testing, Docker en gegevensgeneratoren
 
-2. 
-Overweeg welke vorm van testfixture design pattern het beste gebruikt kan worden per test. Wanneer genereren en wanner hard coderen?
+2. Overweeg welke vorm van testfixture design pattern het beste gebruikt kan worden per test. Wanneer genereren en wanner hard coderen?
 Vertaal een wens naar een test. Schrijf per test de [FEATURE] Die getest wordt, welk [SCENARIO] er is, welke informatie nodig is [GIVEN], [WHEN] het gebeurt en wat er gebeurt [THEN]. Hou tests duidelijk en niet over complex. Dat alle tests samen in een bestand kunnen betekent niet dat ze ook samen moeten.
 
-3. 
-Maak de bestaande integratie tests modulair, maak duidelijker wat er nu getest wordt in de reeds bestaande tests en overweeg of de integratie test niet een end-to-end test is.
+3. Maak de bestaande integratie tests modulair, maak duidelijker wat er nu getest wordt in de reeds bestaande tests en overweeg of de integratie test niet een end-to-end test is.
 
-4.
-Business Central bevat al functionaliteit binnen tests om functionele data niet in gevaar te brengen, en maak gebruik van een generator die niet afhankelijk is van hardcoded informatie.
+4.Business Central bevat al functionaliteit binnen tests om functionele data niet in gevaar te brengen, en maak gebruik van een generator die niet afhankelijk is van hardcoded informatie.
 
 5. Maak gebruik van de effectiviteit en efficiëntie formule om te meten hoe effectief en efficiënt de test omgeving of specifieke onderdelen van de test omgeving zijn. 
 
