@@ -297,7 +297,7 @@ Vertaal een wens naar een test. Schrijf per test de [FEATURE] Die getest wordt, 
 
 3. Maak de bestaande integratie tests modulair, maak duidelijker wat er nu getest wordt in de reeds bestaande tests en overweeg of de integratie test niet een end-to-end test is.
 
-4.Business Central bevat al functionaliteit binnen tests om functionele data niet in gevaar te brengen, en maak gebruik van een generator die niet afhankelijk is van hardcoded informatie.
+4. Business Central bevat al functionaliteit binnen tests om functionele data niet in gevaar te brengen, en maak gebruik van een generator die niet afhankelijk is van hardcoded informatie.
 
 5. Maak gebruik van de effectiviteit en efficiëntie formule om te meten hoe effectief en efficiënt de test omgeving of specifieke onderdelen van de test omgeving zijn. 
 
