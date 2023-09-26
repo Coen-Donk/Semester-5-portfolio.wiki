@@ -227,6 +227,7 @@ Tijdens het bekijken van de code merkte ik ook op dat er weinig asserties worden
 
 Hieruit kan ik concluderen dat er meer nadruk moet worden gelegd op modulariteit. Dit betekent dat de code niet afhankelijk moet zijn van andere code, tenzij dit absoluut noodzakelijk is. Zelfs in dergelijke gevallen moet er zorgvuldig worden nagedacht over hoe dit is opgezet. Bovendien moet er meer aandacht worden besteed aan wat er precies wordt getest. Welke aspecten worden aangepast tijdens de test? Wordt er gecontroleerd of deze wijzigingen correct worden doorgevoerd? Wordt er gekeken naar mogelijke informatie die tijdens de test verloren gaat? Er moet ook worden voorkomen dat dezelfde code meerdere keren wordt getest. Als een functie zowel in testA als in testB wordt aangeroepen, moet er worden overwogen waarom dit het geval is.
 
+Als laatste moet er duidelijk zijn welk pad er bij de integratie test wordt doorlopen. Welke onderdelen worden er getest? Als een integratie van begin tot eind helemaal door test is het dan niet een end-to-end test in plaats van een integratie test?
 
 *** 
 
@@ -276,10 +277,10 @@ Mijn conclusie is dat er twee methoden zijn die directe cijfers opleveren over e
 
 In veel ontwikkelomgevingen wordt gebruik gemaakt van mock-data om de input van klantinteracties na te bootsen. Dit houdt in dat nepgegevens worden gecreëerd die de interactie van een klant met de toepassing nabootsen. Dependency injection wordt veel gebruikt om ervoor te zorgen dat de testomgeving een 'nep' database gebruikt, terwijl de productieomgeving de echte database gebruikt. Dit is niet mogelijk te gebruiken binnen Business Central omdat het gelimiteerd is.
 
-Het is daarom een betere aanpak om een gegevensgenerator te ontwikkelen. Deze generator kan automatisch en realistische testgegevens genereren en deze rechtstreeks aan de database toevoegen. Dit stelt ontwikkelaars in staat om klantinteracties nauwkeurig na te bootsen zonder de beperkingen van mock-data, hoeft de test omgeving niet gebruik te maken van een specifieke omgeving, en kunnen eventuele wijzigingen die tijdens de tests worden aangebracht eenvoudig worden teruggedraaid, zodat de functionele gegevens van de toepassing niet in gevaar komen. Door de generator op een dynamische manier te ontwerpen, is het ook mogelijk om specifieke gegevens te genereren voor specifieke tests als dit mogelijk is.
+Het is daarom een betere aanpak om een gegevensgenerator te ontwikkelen. Deze generator kan automatisch en realistische testgegevens genereren en deze rechtstreeks aan de database toevoegen. Dit stelt ontwikkelaars in staat om klantinteracties nauwkeurig na te bootsen zonder de beperkingen van mock-data, hoeft de test omgeving niet gebruik te maken van een specifieke omgeving, en kunnen eventuele wijzigingen die tijdens de tests worden aangebracht eenvoudig worden teruggedraaid, zodat de functionele gegevens van de toepassing niet in gevaar komen. Door de generator op een dynamische manier te ontwerpen, is het ook mogelijk om specifieke gegevens te genereren voor specifieke tests als dit mogelijk is. Hoe (klant)interacties gesimuleerd kunnen worden via deze generator is simpelweg afhankelijk van welke interactie gevraagd wordt en waar dit moet gebeuren. De gegevens kunnen dan gegenereerd worden op een random manier of op een voorgeprogrammeerde manier. 
 
 ### Conclusie
-Samengevat is het niet mogelijk om dependency injection te gebruiken binnen Business Central omdat de omgeving het simpelweg niet toe laat. Het is daarom handiger om gebruik te maken van een gegevensgenerator zodat er gemakkelijk gegevens gegenereerd worden volgens een structuur die niet van te voren is bepaald en kunnen dankzij test isolation reeds aangepaste gegevens automatisch terug gezet worden om functionele data veilig te houden. 
+Kort Samengevat: Het is niet mogelijk om dependency injection te gebruiken binnen Business Central omdat de omgeving het simpelweg niet toe laat. Het is daarom handiger om gebruik te maken van een gegevensgenerator zodat er gemakkelijk gegevens gegenereerd worden volgens een structuur die niet van te voren is bepaald en kunnen dankzij test isolation reeds aangepaste gegevens automatisch terug gezet worden om functionele data veilig te houden. 
 
 
 
@@ -296,8 +297,16 @@ Overweeg welke vorm van testfixture design pattern het beste gebruikt kan worden
 Vertaal een wens naar een test. Schrijf per test de [FEATURE] Die getest wordt, welk [SCENARIO] er is, welke informatie nodig is [GIVEN], [WHEN] het gebeurt en wat er gebeurt [THEN]. Hou tests duidelijk en niet over complex. Dat alle tests samen in een bestand kunnen betekent niet dat ze ook samen moeten.
 
 3. 
+Maak de bestaande integratie tests modulair, maak duidelijker wat er nu getest wordt in de reeds bestaande tests en overweeg of de integratie test niet een end-to-end test is.
 
+4.
+Business Central bevat al functionaliteit binnen tests om functionele data niet in gevaar te brengen, en maak gebruik van een generator die niet afhankelijk is van hardcoded informatie.
 
+5. Maak gebruik van de effectiviteit en efficiëntie formule om te meten hoe effectief en efficiënt de test omgeving of specifieke onderdelen van de test omgeving zijn. 
+
+6. Dependency injection is niet mogelijk binnen business central. Maak gebruik van een generator. om (klant)interacties te simuleren moet de data of random of van te voren ingericht worden.
+
+Als conclusie is het geadviseerd dat Qwinsoft gebruik maakt van de resultaten van dit onderzoek en zo mogelijk de integratie tests aan past of de manier van testen aanpast. De integratie tests moeten aangepast worden om ze sneller te maken en een datagenerator is nodig. De manier van tests uitvoeren kan ook bevorderen bij de snelheid van de tests door bv gebruik te maken van parallel testing waar mogelijk. Om te meten hoe snel of effectief te tests zijn is het duidelijker waar de problemen binnen de test omgeving zijn. 
 
 Bronnen 
 
