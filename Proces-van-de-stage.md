@@ -44,3 +44,7 @@ Nadit afgemaakt te hebben kreeg ik al wat feedback van Dennis. Ik moet consequen
 Als laatste moet ik meer gebruik maken van de "Random" library. Ik had eerst nog wel code ge hardcoded (bv code = 'A1') in de generator terwijl het mogelijk is om dat te genereren. Dit is meer een kwestie van de libraries beter kennen en onderzoeken. 
 
 Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tests en het werkte wel. hij heeft onderzoek gedaan of de toevoeging van de generator ook echt impact heeft op de snelheid van de tests in het geheel. 
+
+In de tussentijd kon ik doorgaan met werken aan de data generator. Ik moest voor de strain een strain estimate grade out genereren, wat moeilijker was dan simpelweg een strain genereren. Dit omdat de strain estimate grade out meer data zou moeten bevatten voor 20 weken, en de estimate grade out bestaat uit een sales en grade variant, die van elkaar verschillen. Dit heb ik dezelfde dag afkunnen krijgen en in een pull request naar de correcte branch gestuurd. 
+
+Hierna kreeg ik de taak om de apps van ovo-vision in een docker container te uploaden zodat ik daar kan werken in plaats van op een terminal server. Hier liep ik tegen wat problemen aan maar dit lukte mij ook uiteindelijk. Wel met hulp van Bart. 
