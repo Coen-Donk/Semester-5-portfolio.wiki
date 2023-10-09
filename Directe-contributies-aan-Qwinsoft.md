@@ -13,6 +13,11 @@ Generate Gen. Prod. Posting Group.Codeunit.al
 
 Generate Est. Grade Out.Codeunit.al
 
+Generate Call Code.Codeunit.al
+
+Generate Sales.Code.Codeunit.al
+
+Test Call List - 30.Al (initialize procedure toegevoegd en call code generator verbonden)
 
 ### apart
 Onderzoeksrapport
