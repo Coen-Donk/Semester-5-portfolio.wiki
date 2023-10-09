@@ -47,4 +47,10 @@ Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tes
 
 In de tussentijd kon ik doorgaan met werken aan de data generator. Ik moest voor de strain een strain estimate grade out genereren, wat moeilijker was dan simpelweg een strain genereren. Dit omdat de strain estimate grade out meer data zou moeten bevatten voor 20 weken, en de estimate grade out bestaat uit een sales en grade variant, die van elkaar verschillen. Dit heb ik dezelfde dag afkunnen krijgen en in een pull request naar de correcte branch gestuurd. 
 
-Hierna kreeg ik de taak om de apps van ovo-vision in een docker container te uploaden zodat ik daar kan werken in plaats van op een terminal server. Hier liep ik tegen wat problemen aan maar dit lukte mij ook uiteindelijk. Wel met hulp van Bart. 
+Hierna ben ik verder gegaan met mijn onderzoek die ik heb afgerond. 
+
+### Programmeren buiten onderzoek
+
+Na overleg met dennis over welk onderdeel van de tests prioriteit kreeg in het genereren van data ben ik doorgegaan met het genereren van de Call Codes. Hier is wel een misverstand ontstaan. ik begreep dat ik aan de test moest werken zodat deze gegenereerd werd. Ik heb daarom Call code lists en worksheets aangemaakt in de data generator. Deze onderdelen werden al gegenereerd daarentegen. Ik heb gelukkig in snelle tijd alle aanpassingen kunnen weghalen en de nieuwe data generator onderdelen toegevoegd. 
+
+
