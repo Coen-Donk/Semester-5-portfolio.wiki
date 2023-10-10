@@ -47,10 +47,14 @@ Dennis heeft zelf aanpassingen gemaakt op mijn generator, die gebruikt in de tes
 
 In de tussentijd kon ik doorgaan met werken aan de data generator. Ik moest voor de strain een strain estimate grade out genereren, wat moeilijker was dan simpelweg een strain genereren. Dit omdat de strain estimate grade out meer data zou moeten bevatten voor 20 weken, en de estimate grade out bestaat uit een sales en grade variant, die van elkaar verschillen. Dit heb ik dezelfde dag afkunnen krijgen en in een pull request naar de correcte branch gestuurd. 
 
-Hierna ben ik verder gegaan met mijn onderzoek die ik heb afgerond. 
+Hierna ben ik verder gegaan met mijn onderzoek die ik kort hierna heb afgerond. Extra informatie is te vinden in het onderzoeksverslag. 
 
 ### Programmeren buiten onderzoek
 
+Ik vroeg hierna aan Dennis wat de prioriteit kreeg binnen de data generator, en hij kwam met een ander voorstel. Dat ik een nieuwe app maak die een codeunit bevat die een basis opzet geeft aan de Business Central omgeving qua OVO-Vision data wanneer de app geïnstalleerd wordt. Hiervoor moest ik ook gebruik maken van Docker. 
+
 Na overleg met dennis over welk onderdeel van de tests prioriteit kreeg in het genereren van data ben ik doorgegaan met het genereren van de Call Codes. Hier is wel een misverstand ontstaan. ik begreep dat ik aan de test moest werken zodat deze gegenereerd werd. Ik heb daarom Call code lists en worksheets aangemaakt in de data generator. Deze onderdelen werden al gegenereerd daarentegen. Ik heb gelukkig in snelle tijd alle aanpassingen kunnen weghalen en de nieuwe data generator onderdelen toegevoegd. 
+
+hierna heb ik ook de data generator verplaatst naar de nieuwe app zodat de generator al geactiveerd wordt zodra de extensie geïnstalleerd wordt. 
 
 
