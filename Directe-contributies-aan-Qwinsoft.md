@@ -20,6 +20,14 @@ Generate Call Code.Codeunit.al
 
 Generate Sales.Code.Codeunit.al
 
+![image](https://github.com/Coen-Donk/Semester-5-portfolio/assets/78910701/ee7e3a6e-903e-45d0-b977-19a07eb785db)
+
+![image](https://github.com/Coen-Donk/Semester-5-portfolio/assets/78910701/70c01d1d-bddf-4a8f-be0f-17541c6dd7a4)
+Hierboven is een methode van mijn strain generator te zien.
+
+![image](https://github.com/Coen-Donk/Semester-5-portfolio/assets/78910701/1bb261b2-188b-47fb-ad1f-e33526eb1beb)
+Hierboven is een methode van mijn item generator te zien. Zoals je ziet wordt alles automatisch gegenereerd.
+
 Test Call List - 30.Al (initialize procedure toegevoegd en call code generator verbonden)
 
 ### apart
