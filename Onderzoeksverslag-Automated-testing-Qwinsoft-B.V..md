@@ -265,7 +265,7 @@ Gevonden bugs zijn bugs die automatisch door het systeem zijn gevonden. Bugs nie
 
 Voor efficiëntie is het vrij eenvoudig. Meet hoe lang je tests duren. Je kunt de volgende formule gebruiken om te helpen:
 
-Testefficiëntie (in procenten) = aantal tests / totale tijd * 100%. Hierbij staat 100% voor zeer efficiënt en 0% voor zeer traag. Natuurlijk kan dit variëren van test tot test, of een test al dan niet efficiënt is. Maar als de score laag is en er zijn veel tests, rijst de vraag of al deze tests daadwerkelijk samen moeten worden uitgevoerd. Stel dat je een lage score hebt en een paar tests die lang duren, dan is het de vraag of die tests kunnen worden opgesplitst of elders efficiënter kunnen worden uitgevoerd (bijvoorbeeld door middel van parallel testen).[<sup>8</sup>](https://www.softwaretestinghelp.com/efficiency-testing/) 
+Testefficiëntie (in procenten) = aantal tests / totale tijd (In seconden) * 100%. Hierbij staat 100% voor zeer efficiënt en 0% voor zeer traag. Natuurlijk kan dit variëren van test tot test, of een test al dan niet efficiënt is. Maar als de score laag is en er zijn veel tests, rijst de vraag of al deze tests daadwerkelijk samen moeten worden uitgevoerd. Stel dat je een lage score hebt en een paar tests die lang duren, dan is het de vraag of die tests kunnen worden opgesplitst of elders efficiënter kunnen worden uitgevoerd (bijvoorbeeld door middel van parallel testen).[<sup>8</sup>](https://www.softwaretestinghelp.com/efficiency-testing/) 
 
 #### Conclusie
 
