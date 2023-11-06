@@ -196,6 +196,13 @@ Het is van essentieel belang om ervoor te zorgen dat de testdata en scenario's d
 
 Hierdoor wordt de validiteit en relevantie van je tests vergroot, en kunnen ze effectiever bijdragen aan het waarborgen van de kwaliteit en betrouwbaarheid van de applicatie. Het zorgt er ook voor dat de tests bruikbare feedback opleveren die ontwikkelaars kunnen helpen om de applicatie te verbeteren op een manier die aansluit bij de behoeften van de gebruikers.
 
+#### Test niet als het al getest wordt
+
+Het is handig om per test te kijken naar wat je daadwerkelijk wilt testen. Moet er getest worden of iets aan de database toegevoegd wordt? Of een bepaalde error ontstaat? Of misschien of dat er een specifiek pad ook echt doorlopen wordt? 
+
+Het is namelijk niet nodig om te testen of iets toegevoegd wordt aan de database. Dat test Microsoft al. Er hoeft ook niet getest worden of iets gevalideerd wordt mits er geen complexe achterliggende functies zijn binnen de validatie. En als deze aanwezig zijn is het de vraag of dat deze daar ook horen en niet misschien in een codeunit. Interacties met de database zijn dus niet echt aantrekkelijk om te testen. Zo ver mogelijk moet er alleen getest worden of de verwachte resultaten ook kloppen van een bepaalde functie. Als het niet mogelijk is om dit te testen zonder de database te raadplegen dan moet het wel. [<sup>9</sup>](https://vjeko.com/2023/11/02/directions-emea-2023-demo-decoupling-base-app/#comments) 
+
+
 ### Bad practices
 
 Iets wat vaak voorkomt en sterk wordt afgeraden door veel programmeurs, is het schrijven van te grote tests. Hoewel het belangrijk is om een uitgebreide testdekking te hebben, moet er vermeden worden om tests alleen maar groot te maken met als doel zoveel mogelijk scenario's te dekken. Dit kan namelijk leiden tot verschillendenadelen, zoals:
