@@ -157,7 +157,7 @@ Klantinteracties simuleren in een testomgeving kan complex en tijdrovend zijn, m
 Oplossing:
 Docker wordt veel gebruikt om gecontaineriseerd applicaties te maken en te draaien waardoor een geïsoleerde en reproduceerbare omgeving wordt gecreëerd voor het simuleren van klantinteracties. Dit verbetert de betrouwbaarheid en consistentie van tests en maakt het gemakkelijker om verschillende scenario's te testen. [<sup>4</sup>](https://docs.docker.com/get-started/overview/)
 
-### Samenvatting interview + literatuur onderzoek.
+### Samenvatting interview en literatuur onderzoek.
 
 Kortom, het probleem rondom testing is ontstaan uit een gebrek aan testing mogelijkheden in eerdere versies. Hier wordt aan gewerkt, maar tests die bestaan duren te lang en zijn verbonden met een database die vaak opnieuw ingericht moet worden voor de tests. Uit het literatuur onderzoek heb ik interessante onderwerpen gevonden die gebruikt kunnen worden in de stageopdracht of in de toekomst van Qwinsoft om de testomgeving te verbeteren en versnellen zoals Bijvoorbeeld Docker of parallelle test uitvoering. 
 ***
@@ -240,7 +240,7 @@ Als laatste moet er duidelijk zijn welk resultaat er bij de integratietest verkr
 
 ## 4. Hoe kan kan mock-data en/of kunstmatig gegenereerde gegevens het best geïntegreerd worden in de testomgeving zonder functionele data in gevaar te brengen?
 
-### Interview + Component test
+### Interview en Component test
 
 Om deze deelvraag te beantwoorden heb ik aan de product owner gevraagd of er al een mock-data generator bestaat en hoe deze geïmplementeerd is. Het bleek dat er een basis van een flock data generator aanwezig is omdat deze anders niet getest kan worden, maar daarnaast is er nog niks. Ik ben daarom van plan om zelf al een begin te maken van een mock-data generator om te kijken hoe deze het beste geïmplementeerd kan worden. Ik verwacht dat deze het beste ontworpen kan worden door de mock-data in de bestaande records op te slaan, tests er op uit te voeren, en daarna weer te verwijderen. Door gebruik te maken van een hard gecodeerd ID, is het gemakkelijk om de originele test data terug te vinden en te verwijderen zodat het niet in de development of production omgeving achterblijft. Door het ID zo uniek te maken dat het apart is van hoe een ID er normaal uit te zien, is het ook gemakkelijk te differentiëren van andere items.
 
